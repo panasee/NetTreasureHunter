@@ -10,6 +10,10 @@
 
 [打开在线版](https://panasee.github.io/NetTreasureHunter/)，在顶部点 **中** 即可切换为中文。首次打开默认英文，浏览器会记住你的选择。无需安装或注册，点 **随机发现** 就能从 70 条精选中出发。
 
+> **已归档 · v1.0.0**　这次探索实验已完成，在线版保留，暂无后续更新计划。资源最后核查于 2026 年 12 月 26 日，外部链接和内容可能变更或失效。
+>
+> [下载离线版](https://github.com/panasee/NetTreasureHunter/releases/download/v1.0.0/NetTreasureHunter-v1.0.0.html)，用浏览器打开 HTML 文件即可探索。访问原站仍需联网。
+
 ## 第一次探索
 
 <p align="center"><img src="docs/art/trail.svg" width="760" alt="从照片故事出发，走进蛙鸣池塘，再去找猫"></p>
@@ -38,7 +42,7 @@ GitHub Pages 会为安全目的记录访客 IP。[托管说明](https://docs.git
 
 **第 3 期 · 2026-12-26**　累计登记 400 条 · 尝试核查 194 条 · 135 条读到实质内容 · 70 条精选 · 14 项有实际操作或动态呈现记录。其余 56 条精选注明未实测。本期另有 134 条线索留在本地待核查队列。
 
-AI 辅助发现、整理和核查。每条资源标明核查范围，第三方内容权利归各自权利人。链接失效、内容纠错或权利问题请通过 [Issues](https://github.com/panasee/NetTreasureHunter/issues) 反馈，请勿公开个人信息。
+AI 辅助发现、整理和核查。每条资源标明核查范围，第三方内容权利归各自权利人。
 
 <details>
 <summary>研究文档、数据与核查依据</summary>

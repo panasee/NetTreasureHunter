@@ -10,6 +10,10 @@
 
 [Start exploring](https://panasee.github.io/NetTreasureHunter/) without an account or installation. Pick **Surprise Me** to visit one of 70 curated corners of the web. The **EN / 中** switch at the top remembers your choice in this browser.
 
+> **Archived · v1.0.0** — This experiment is complete. The site remains available, with no further updates planned. Links were last checked on December 26, 2026 and may change or stop working.
+>
+> [Download the offline edition](https://github.com/panasee/NetTreasureHunter/releases/download/v1.0.0/NetTreasureHunter-v1.0.0.html) and open the HTML file in a browser. Only visits to external sites require an internet connection.
+
 ## Your first trail
 
 <p align="center"><img src="docs/art/trail.svg" width="760" alt="Downpour, Frog Chorus and Where’s Madeleine?"></p>
@@ -39,7 +43,7 @@ Bookmarks, history, marks and settings stay in your browser. The live site, loca
 
 **Edition 3 · December 26, 2026** — We recorded 400 candidates, attempted to verify 194, read substantive material on 135 and published 70 picks. For 14 picks we recorded an interaction or observed dynamic behavior. For the other 56 we reviewed the content without testing the main feature. A separate local queue held 134 unreviewed leads.
 
-AI assisted with discovery, writing and verification. Each card explains what was checked. Third-party works belong to their respective rights holders. [Report a broken link, correction or rights concern](https://github.com/panasee/NetTreasureHunter/issues) without posting personal details.
+AI assisted with discovery, writing and verification. Each card explains what was checked. Third-party works belong to their respective rights holders.
 
 <details>
 <summary>Research, data and review notes (mostly in Chinese)</summary>
