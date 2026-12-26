@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 116" width="760" height="116">
+  <defs>
+    <path id="wave" d="M0 4Q7-3 14 4T28 4 42 4 56 4" stroke="#689a95" fill="none" stroke-width="1.6"/>
+    <path id="star" d="M0-8L2-2 8 0 2 2 0 8-2 2-8 0-2-2Z" fill="#d86438"/>
+  </defs>
+  <rect width="760" height="116" rx="16" fill="#f8f5e9"/>
+  <path d="M-10 21Q64 10 82 42T186 52C233 17 303 11 280 41S247 18 303 33L382 56C506 86 493 4 578 28S688 51 780 12" fill="none" stroke="#387577" stroke-width="2" stroke-dasharray="5 6"/>
+  <use href="#wave" x="15" y="70"/><use href="#wave" x="177" y="75"/>
+  <use href="#wave" x="440" y="28"/><use href="#wave" x="700" y="73"/>
+  <use href="#star" x="201" y="23"/><use href="#star" x="318" y="69"/><use href="#star" x="536" y="56"/>
+  <g fill="none" stroke="#133c46" stroke-width="3" stroke-linejoin="round">
+    <g transform="translate(122 44) rotate(-9)">
+      <rect x="-34" y="-24" width="68" height="50" rx="6" fill="#ffab71"/>
+      <path d="M-33 11L-14-8 0 4 11-4 32 15V20H-33Z" fill="#448681" stroke="none"/>
+      <circle cx="19" cy="-12" r="5" stroke="none" fill="#fff6d7"/>
+    </g>
+    <g transform="translate(380 46)">
+      <path d="M-29 0A13 13 0 1 1-8-15H8A13 13 0 1 1 29 0C48 33-48 33-29 0Z" fill="#8cc9aa"/>
+      <circle cx="-20" cy="-10" r="3" fill="#133c46"/><circle cx="20" cy="-10" r="3" fill="#133c46"/>
+      <path d="M-14 4Q0 13 14 4M-40-15L-49-20M40-15L49-20M-40-6H-51M40-6H51"/>
+    </g>
+    <g transform="translate(638 45)">
+      <path d="M-27-28L-9-15H9L27-28V4C27 32-27 32-27 4Z" fill="#ffb476"/>
+      <path d="M-15 0L-10 2M15 0L10 2M-4 7Q0 13 4 7M-17 8L-39 5M17 8L39 5M-17 13L-37 17M17 13L37 17"/>
+    </g>
+  </g>
+  <g font-family="Georgia,serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#133c46">
+    <text x="122" y="99">Downpour</text><text x="380" y="99">Frog Chorus</text><text x="638" y="99">Where’s Madeleine?</text>
+  </g>
+</svg>

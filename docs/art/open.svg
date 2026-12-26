@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="54" viewBox="0 0 320 54">
+  <rect x="2" y="2" width="316" height="50" rx="25" fill="#ff9963" stroke="#163b42" stroke-width="2"/>
+  <rect x="7" y="7" width="306" height="40" rx="20" fill="none" stroke="#994729" stroke-dasharray="3 4"/>
+  <g fill="#123642">
+    <path d="M21 27L31 25 33 15 35 25 45 27 35 29 33 39 31 29Z"/>
+    <text x="159" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold">Explore online · 在线探索</text>
+    <path d="M280 34L294 20M281 20H294V33" stroke="#123642" stroke-width="2.5" fill="none"/>
+  </g>
+</svg>

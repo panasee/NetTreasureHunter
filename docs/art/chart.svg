@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="960" height="184" role="img" aria-labelledby="title">
+  <title id="title">Internet Treasure Hunter</title>
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".35">
+      <stop stop-color="#1b5057"/><stop offset=".55" stop-color="#113746"/><stop offset="1" stop-color="#15505a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0H32" fill="none" stroke="#98cdc3" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="184" rx="16"/></clipPath>
+    <path id="coast" d="M-30 174Q11 169 19 139T54 105C92 90 49 66 102 57S132 11 175-10Q222-27 215-55"/>
+    <path id="spark" d="M-7 0L-1.6-1.7 0-8 1.6-1.7 7 0 1.6 1.7 0 8-1.6 1.7Z"/>
+    <g id="shelf" stroke="#86bbac" stroke-width="1.2" fill="none">
+      <use href="#coast" fill="#45817d" opacity=".64"/>
+      <use href="#coast" x="-10" y="-5"/><use href="#coast" x="-22" y="-8"/>
+      <use href="#coast" x="-39" y="-11"/><use href="#coast" x="-52" y="-17"/>
+      <use href="#coast" x="-70" y="-22"/><use href="#coast" x="-93" y="-23"/>
+      <use href="#coast" x="9" y="6"/><use href="#coast" x="17" y="13" stroke-dasharray="1 4"/>
+      <path d="M100 85C92 75 135 67 135 75S111 100 100 85Z" fill="#45817d"/>
+    </g>
+    <g id="needle"><path d="M0-52L9-9 0 0-9-9Z" fill="#ff8757"/><path d="M0-52V0L-9-9Z" fill="#ffeac5"/></g>
+    <g id="cross"><use href="#needle"/><use href="#needle" transform="rotate(90)"/><use href="#needle" transform="rotate(180)"/><use href="#needle" transform="rotate(270)"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="184" fill="url(#sea)"/>
+    <rect width="960" height="184" fill="url(#grid)"/>
+    <use href="#shelf"/><use href="#shelf" transform="translate(960 184) rotate(180)"/>
+    <path d="M-5 156Q37 180 104 132M104 132C172 82 208 195 320 168S432 151 503 159 621 179 699 134Q733 115 773 85" fill="none" stroke="#f5ce8b" stroke-width="1.8" stroke-dasharray="6 6"/>
+    <g fill="#ffda92"><use href="#spark" x="224" y="57"/><use href="#spark" x="704" y="59"/><use href="#spark" x="650" y="151"/><use href="#spark" x="916" y="48"/></g>
+    <g transform="translate(155 100)">
+      <g stroke="#87bbac" fill="#133c46"><circle r="57"/><circle r="50" stroke-dasharray="1 4" stroke-width="6"/><circle r="42"/></g>
+      <use href="#cross" transform="rotate(62) scale(.62)"/><use href="#cross" transform="rotate(17)"/>
+      <circle r="7" fill="#143742" stroke="#ffedc7" stroke-width="3"/>
+    </g>
+    <g transform="translate(794 78)">
+      <circle r="22" stroke="#ffab75" fill="#133c46" stroke-dasharray="1 4"/>
+      <path d="M-9-8L9 8M9-8L-9 8" stroke="#ff895e" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="480" y="54" fill="#ffd398" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="5">FIELD NOTES</text>
+      <text x="480" y="103" fill="#fff6db" font-family="Georgia,serif" font-size="43" font-weight="bold" textLength="500" lengthAdjust="spacingAndGlyphs">Internet Treasure Hunter</text>
+      <text x="480" y="134" fill="#bce0d2" font-family="sans-serif" font-size="16" letter-spacing="6">互联网寻宝</text>
+    </g>
+  </g>
+</svg>

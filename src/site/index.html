@@ -10,34 +10,39 @@
 </head>
 <body>
 <header><div class="wrap top">
-  <a class="logo" href="#home"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#133c46"/><path fill="#fff3d5" d="M20 4l3 13 13 3-13 3-3 13-3-13-13-3 13-3Z"/><path fill="#f17949" d="M31 9L23 23 9 31l8-14Z"/><circle cx="20" cy="20" r="2.5" fill="#fff"/></svg><span>互联网寻宝<small>INTERNET TREASURE HUNTER</small></span></a>
-  <nav aria-label="个人书架"><button data-view="all">探索</button><button data-atlas>宝藏地图</button><button data-view="daily">今日发现</button><button data-view="marks">标记</button><button data-view="saved">收藏夹</button><button data-view="visited">足迹</button></nav>
+  <a class="logo" href="#home"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#133c46"/><path fill="#fff3d5" d="M20 4l3 13 13 3-13 3-3 13-3-13-13-3 13-3Z"/><path fill="#f17949" d="M31 9L23 23 9 31l8-14Z"/><circle cx="20" cy="20" r="2.5" fill="#fff"/></svg><span class="brand"><span data-en="Internet">互联网寻宝</span><small data-en="TREASURE HUNTER">INTERNET TREASURE HUNTER</small></span></a>
+  <nav aria-label="个人书架"><button data-view="all" data-en="Explore">探索</button><button data-atlas data-en="Map">宝藏地图</button><button data-view="daily" data-en="Daily">今日发现</button><button data-view="marks" data-en="Marks">标记</button><button data-view="saved" data-en="Saved">收藏夹</button><button data-view="visited" data-en="History">足迹</button></nav>
+  <div id="languages" role="group" aria-label="Language / 语言">
+    <button lang="en" data-lang="en" aria-label="English">EN</button>
+    <button lang="zh-CN" data-lang="zh-CN" aria-label="简体中文">中</button>
+  </div>
   <button id="manage" aria-label="数据与备份" title="数据与备份"></button>
 </div></header>
 <main class="wrap" id="home">
 <section class="hero">
 <!-- coast.svg -->
-<div class="intro"><div class="issue">FIELD NOTES &nbsp; / &nbsp; VOL. <!-- edition --></div><h1>下一站，未知<span>。</span></h1>
-<p>从一张井盖图鉴，到一颗手绘的星球。</p>
-<button id="surprise">随机发现 <small>Surprise Me</small></button></div>
+<div class="intro"><div class="issue">FIELD NOTES &nbsp; / &nbsp; VOL. <!-- edition --></div><h1><span data-en="Follow a clue">下一站，未知</span><span data-en=".">。</span></h1>
+<p data-en="From a manhole cover to a hand-drawn planet.">从一张井盖图鉴，到一颗手绘的星球。</p>
+<button id="surprise"><span data-en="Surprise Me">随机发现</span><small>Surprise Me</small></button></div>
 </section>
 <div id="warning" role="alert"></div>
 <section class="shelf">
 <div class="toolbar"><h2 id="title"></h2><span id="count" role="status"></span>
 <label class="search"><input type="search" placeholder="搜名称、标签、关键词…" aria-label="搜索宝藏" id="q"><kbd>/</kbd></label>
-<button id="filter" aria-expanded="false" aria-controls="filters">筛选</button></div>
+<button id="filter" aria-expanded="false" aria-controls="filters"><span data-en="Filters">筛选</span></button></div>
 <div id="preferences" hidden>
- <div><b>今日选取方式</b><p id="method"></p></div>
- <button id="personalize" role="switch" aria-checked="true">个性化</button>
+ <div><b data-en="How we picked these">今日选取方式</b><p id="method"></p></div>
+ <button id="personalize" role="switch" aria-checked="true" data-en="Personalize">个性化</button>
 </div>
 <div id="marked" aria-label="按个人标记筛选" hidden></div>
-<div id="picks"><button data-pick="">全部</button><button data-pick="新到">新到</button><button data-pick="优先体验">优先体验</button><button data-pick="意外发现">意外发现</button><button data-pick="实测">仅看实测</button></div>
+<div id="picks"><button data-pick="" data-en="All">全部</button><button data-pick="新到" data-en="New">新到</button><button data-pick="优先体验" data-en="Start here">优先体验</button><button data-pick="意外发现" data-en="Unexpected">意外发现</button><button data-pick="实测" data-en="Tested">仅看实测</button></div>
 <div id="filters" hidden></div><div id="active"></div>
 <div id="grid"></div></section>
-<footer>INTERNET TREASURE HUNTER　 /　 <!-- edition --> <a href="#home">回到顶部 ↑</a></footer>
+<footer>INTERNET TREASURE HUNTER　 /　 <!-- edition --> <a href="#home" data-en="Back to top ↑">回到顶部 ↑</a></footer>
 </main>
 <dialog id="detail"></dialog><dialog id="backup"></dialog>
 <div id="toast" role="status"></div>
+<script id="english" type="application/json"><!-- english --></script>
 <script id="data" type="application/json"><!-- resources --></script>
 <script><!-- art.js --></script><script><!-- library.js --></script><script><!-- atlas.js --></script><script><!-- app.js --></script>
 </body></html>

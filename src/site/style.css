@@ -11,12 +11,22 @@ header{border-bottom:1px solid var(--line)}
 .logo small{font-size:9px;letter-spacing:1.1px;margin-top:3px}
 nav{gap:32px}nav button{height:48px;position:relative;font-weight:600;color:var(--muted)}
 nav button[aria-pressed=true]{color:var(--ink)}nav button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;width:24px;height:3px;background:#d9663d;border-radius:3px}
-#manage{border-left:1px solid var(--line);padding-left:25px;height:26px}
+#manage{height:36px;width:32px}
+#languages{position:relative;display:flex;align-items:center;padding:3px;border:1px solid #71928e;border-radius:24px;background:var(--paper)}
+#languages:before{content:"";position:absolute;left:-16px;height:22px;border-left:1px solid var(--line)}
+#languages button{font:700 13px/1 "Segoe UI",sans-serif;width:36px;height:28px;border-radius:20px}
+#languages button[aria-pressed=true]{background:#ff985f;color:#133c46}
+#languages button:hover{background:#ffbf91;color:#133c46}
+html:lang(en) .brand{font-size:20px;letter-spacing:0}
+html:lang(en) .brand small{font-size:10px;letter-spacing:1px}
+html:lang(en) h1{letter-spacing:-.025em}
+html:lang(en) .intro p{letter-spacing:0}
+html:lang(en) #surprise small{display:none}
 .hero{margin-top:27px;background:#113646;position:relative;isolation:isolate;overflow:hidden;border-radius:18px;color:#fffae9}
 .coast{position:absolute;z-index:-2;right:0;top:0;height:100%}
 .intro{padding:38px 5% 39px;width:fit-content}
 .issue{font-size:12px;color:#f7ce92;letter-spacing:2.7px;display:flex;gap:13px;align-items:center}.issue:before{content:"";width:29px;height:1px;background:currentColor}
-h1{font:700 clamp(38px,4.3vw,59px)/1.25 var(--serif);letter-spacing:2px;margin:13px 0 6px}h1 span{color:#ffac68}
+h1{font:700 clamp(38px,4.3vw,59px)/1.25 var(--serif);letter-spacing:2px;margin:13px 0 6px}h1 span:last-child{color:#ffac68}
 .intro p{font-size:16px;letter-spacing:1px;color:#e2ede2}
 #surprise,.primary{background:var(--orange);color:#18343b;padding:12px 22px;border-radius:30px;font-weight:700;gap:11px;text-decoration:none;display:inline-flex;align-items:center}
 #surprise{margin-top:26px}#surprise small{opacity:.8;font:italic bold 15px Georgia}
@@ -122,4 +132,20 @@ dialog::backdrop{background:#072529aa;backdrop-filter:blur(4px)}
 @media(max-width:920px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.coast{height:100%}.top,nav{gap:18px}.intro{padding:32px 4%}.intro p{font-size:14px}}
 @media(max-width:740px){.top{flex-wrap:wrap;justify-content:space-between;padding:14px 0 8px;gap:4px}nav{width:100%;order:3;justify-content:space-between;gap:0}nav button{height:40px;font-size:14px}.hero{margin-top:15px}.coast{height:215px;right:-35px;top:auto;bottom:0}.hero:before{background:linear-gradient(180deg,#113646 30%,transparent 70%),linear-gradient(90deg,#113646 0%,transparent 65%)}.intro{padding:25px 5% 73px}.intro p{letter-spacing:0}.issue{font-size:10px}#surprise{margin-top:20px;padding:10px 15px;font-size:14px}#surprise small{display:none}.toolbar{flex-wrap:wrap}.toolbar h2{font-size:24px}.search{order:4;width:100%}.shelf{padding-top:22px}#picks{gap:6px}#picks button{padding:5px 10px;font-size:13px}#grid{margin-top:17px}#filters select{flex:1 1 42%;min-width:0}#filter{height:37px}}
 @media(max-width:590px){#grid{grid-template-columns:1fr;gap:18px}.art{max-height:175px}.copy{padding:16px 18px}.coast{height:175px;right:-28px}.intro{padding-bottom:106px}.intro p{font-size:13px}.logo{font-size:19px}h1{font-size:34px}.intro .issue{letter-spacing:2px}.inside{font-size:14px}dialog{width:96%}.actions{gap:6px}.secondary,.primary{padding:10px 12px}.tags{gap:8px}}
+.branch.sourced small{display:block;padding-right:85px}
+@media(min-width:741px) and (max-width:1070px){.top,nav{gap:clamp(10px,1.6vw,16px)}nav button{font-size:14px}#languages:before{display:none}}
+@media(max-width:740px){
+ #languages:before{display:none}
+ #languages button{width:32px}
+ .top nav{flex-wrap:wrap}
+ html:lang(en) .intro p{max-width:29ch;text-wrap:balance}
+ html:lang(en) footer{letter-spacing:1px}
+}
+@media(max-width:410px){
+ .top .logo{gap:6px}
+ .logo svg{width:30px}
+ .top .logo small{font-size:8px;letter-spacing:.65px}
+ .top nav button{font-size:12px}
+ html:lang(en) .toolbar h2{font-size:21px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

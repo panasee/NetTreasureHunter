@@ -1,14 +1,22 @@
-# 互联网寻宝
+<h1 align="center"><img src="docs/art/chart.svg" width="960" alt="Internet Treasure Hunter · 互联网寻宝"></h1>
 
-**[English](README.md)** · 简体中文
+<p align="center">
+  <a href="README.md">English</a> · <strong>简体中文</strong>
+</p>
 
-## [直接打开在线版 ↗](https://panasee.github.io/NetTreasureHunter/)
+<p align="center">
+  <a href="https://panasee.github.io/NetTreasureHunter/"><img width="288" src="docs/art/open.svg" alt="直接打开在线版"></a>
+</p>
 
-无需安装或注册。点 **随机发现**，从日本的街头摄影、会分岔的故事或一池蛙鸣开始。每张卡片都告诉你怎么玩、出处在哪里、哪些功能已经核查。
+[打开在线版](https://panasee.github.io/NetTreasureHunter/)，在顶部点 **中** 即可切换为中文。首次打开默认英文，浏览器会记住你的选择。无需安装或注册，点 **随机发现** 就能从 70 条精选中出发。
 
 ## 第一次探索
 
-按 `/`，搜索 **Downpour**，打开「把手机相册变成分支故事」。点 **宝藏地图**，沿线走到「只许蛙鸣的池塘」，再点 **←**（上一站），换条路去找「玛德琳躲在哪儿？」。
+<p align="center"><img src="docs/art/trail.svg" width="760" alt="从照片故事出发，走进蛙鸣池塘，再去找猫"></p>
+
+1. 按 `/`，搜索 **Downpour**，打开「把手机相册变成分支故事」。
+2. 点 **宝藏地图**，沿线走到「只许蛙鸣的池塘」。
+3. 点 **←** 回到上一站，换条路去找「玛德琳躲在哪儿？」。
 
 | 想做什么 | 怎么操作 |
 |---|---|
@@ -95,6 +103,7 @@ python -B -X utf8 discover.py --fetch
 - [data/candidates/](data/candidates/) 保存来源、原始与最终地址、访问条件、核验和判断。下一批用新的 JSONL 文件追加，沿用现有字段和实际日期。不要重排旧行，路线引用文件名和行号。
 - 精选须至少读到支持推荐的一手材料。提供中文名、标签、具体玩法和未测范围，在 [routes.json](data/catalog/routes.json) 的一条主题路线中加入记录号。推荐分组可不选。每条路线至少三个不同资源。新批沿用 [第 3 期样例](data/candidates/trail_science.jsonl)，edition 填下一期的正整数。最高精选期号对应“新到”。为新分支补充[证据与关系类型](docs/round3.md)。
 - 入选与淘汰都要登记来源、核查结果和理由。重新运行离线 discover.py 后，已登记地址和确认的跳转地址会移出队列。勿直接编辑生成的 inbox 文件。
+- 在 [entries.en.json](data/catalog/entries.en.json) 中按资源 ID 填写英文卡片，在 [terms.en.json](data/catalog/terms.en.json) 中补充新增的筛选词、路线名与关联说明。构建时自动检查翻译是否齐全。
 - [src/collector/](src/collector/) 负责已有目录解析、校验和归并，[src/site/](src/site/) 负责离线页面。运行构建后复查 [tests/](tests/) 和页面。生成的 resources.json、counts.md、treasures.md 和 HTML 会更新，请编辑源数据。
 
 </details>

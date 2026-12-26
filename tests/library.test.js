@@ -47,6 +47,21 @@ const epoch=new Date(2026,11,26,12).getTime();
 const first=Date.UTC(2026,11,26)/86400000;
 const mark=(key,item=blank)=>toggleMark(item,key,epoch);
 
+test('语言切换只翻译每日推荐的理由，保留反馈、顺序与推荐结果',()=>{
+ const terms=require('../data/catalog/terms.en.json');
+ const entries=require('../data/catalog/entries.en.json');
+ const translated=cards.map(card=>({...card,...entries[card.id]}));
+ const seed=cards.find(card=>card.name==='Downpour');
+ const library={[seed.id]:mark('again')};
+ for(let day=first;day<first+7;day++){
+   const zh=recommend(cards,library,day,true);
+   const en=recommend(translated,library,day,true,terms);
+   assert.deepEqual(en.map(p=>p.card.id),zh.map(p=>p.card.id));
+   for(const {why} of en)assert.doesNotMatch(why,/undefined|按日轮换|你标了|自由探索|换条路线/);
+   if(day===first)assert.ok(en.some(p=>p.why.includes(entries[seed.id].title)));
+ }
+});
+
 test('旧版收藏足迹升级，标记与撤销按操作时间独立合并',()=>{
  const id=cards[0].id;
  const old={version:1,items:{[id]:{saved:true,visits:[101]}}};

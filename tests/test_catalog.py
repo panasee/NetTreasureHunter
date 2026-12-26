@@ -101,6 +101,15 @@ class TestCatalog(unittest.TestCase):
         self.assertNotIn('<!-- resources -->',page)
         self.assertEqual({r['url'] for r in self.cards},{r['url'] for r in self.rows if r['selected']})
 
+    def test_english_edition(self):
+        page = (ROOT/'build/index.html').read_text('utf8')
+        raw = page.split('<script id="english" type="application/json">')[1].split('</script>')[0]
+        edition = json.loads(raw)
+        self.assertEqual(edition, build.english_catalog(self.cards))
+        self.assertEqual(set(edition['entries']), {card['id'] for card in self.cards})
+        with self.assertRaisesRegex(ValueError, 'Missing English term'):
+            build.english_catalog([dict(self.cards[0],tags=['missing-tag']), *self.cards[1:]])
+
     def test_backup_reopen(self):
         with TemporaryDirectory() as tmp, closing(sqlite3.connect(':memory:')) as db:
             snapshot(db,self.rows,self.cards)

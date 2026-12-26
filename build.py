@@ -121,6 +121,28 @@ def reading_list(cards):
     return '\n'.join(md)+'\n'
 
 
+def english_catalog(cards):
+    data = ROOT/'data/catalog'
+    terms = json.loads((data/'terms.en.json').read_text('utf8'))
+    entries = json.loads((data/'entries.en.json').read_text('utf8'))
+    ids = {card['id'] for card in cards}
+    if set(entries) != ids:
+        missing = [(card['id'],card['name']) for card in cards if card['id'] not in entries]
+        raise ValueError(f'English catalog mismatch. Missing {missing}, extra {set(entries)-ids}')
+    fields = {'title','summary','reason','tip','limit','access','trail','evidence','author'}
+    for card in cards:
+        item = entries[card['id']]
+        if set(item) != fields or not all(isinstance(x,str) and x.strip() for x in item.values()):
+            raise ValueError('Invalid English entry for '+card['id'])
+        labels = [card[k] for k in ('category','type','lang','route','strategy')] + card['tags']
+        for edge in card['connections']:
+            labels.extend((edge['kind'],edge['note']))
+        for key in labels:
+            if not terms.get(key,'').strip():
+                raise ValueError('Missing English term: '+key)
+    return dict(entries=entries,terms=terms)
+
+
 def build(export=None):
     rows = list(events())
     groups = group_events(rows)
@@ -142,6 +164,8 @@ def build(export=None):
         html = html.replace('<!-- '+name+' -->',(site/name).read_text('utf8'))
     payload = json.dumps(cards,ensure_ascii=False,indent=2)
     html = html.replace('<!-- resources -->',payload.replace('<',r'\u003c'))
+    english = json.dumps(english_catalog(cards),ensure_ascii=False)
+    html = html.replace('<!-- english -->',english.replace('<',r'\u003c'))
     out = ROOT/'build/index.html'
     out.parent.mkdir(exist_ok=True)
     out.write_text(html,'utf8')

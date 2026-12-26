@@ -1,33 +1,37 @@
-# Internet Treasure Hunter
+<h1 align="center"><img src="docs/art/chart.svg" width="960" alt="Internet Treasure Hunter · 互联网寻宝"></h1>
 
-English · [简体中文](README.zh-CN.md)
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-## [Explore the live site ↗](https://panasee.github.io/NetTreasureHunter/)
+<p align="center">
+  <a href="https://panasee.github.io/NetTreasureHunter/"><img width="288" src="docs/art/open.svg" alt="Explore the live site"></a>
+</p>
 
-No installation or account required. Hit **Surprise Me** to explore 70 handpicked corners of the web, from faces hidden in Japanese street photos to a pond where strangers can speak only in frog calls.
+[Start exploring](https://panasee.github.io/NetTreasureHunter/) without an account or installation. Pick **Surprise Me** to visit one of 70 curated corners of the web. The **EN / 中** switch at the top remembers your choice in this browser.
 
 ## Your first trail
 
-The site is in Chinese. The labels below match the buttons on screen.
+<p align="center"><img src="docs/art/trail.svg" width="760" alt="Downpour, Frog Chorus and Where’s Madeleine?"></p>
 
-1. Press `/`, search for **Downpour**, and open the card titled **把手机相册变成分支故事**.
-2. Select **宝藏地图** (Treasure Map) and follow **只许蛙鸣的池塘** to *Frog Chorus*.
-3. Use **←** to go back, then take the other branch to **玛德琳躲在哪儿？** (*Where’s Madeleine?*). Can you spot the cat?
+1. Press `/`, search for **Downpour** and open **Turn photos into branching stories**.
+2. Select **Treasure map** and follow **A pond where everyone croaks** to *Frog Chorus*.
+3. Use **←** to go back, then take **Find the cat in the photo** to *Where’s Madeleine?*. Can you spot her?
 
 | To… | Try this |
 |---|---|
-| Find something unexpected | **随机发现** (Surprise Me) picks from your current results. Read the suggested activity and verification notes, then choose **前往原站** to visit the original site. |
-| Narrow the list | Search in English or Chinese, click a tag, or use **筛选** to combine language, type, category and trail. Try **新到** (New), **优先体验** (Start here), **意外发现** (Unexpected) or **仅看实测** (Tested). |
-| Follow a connection | On **宝藏地图**, solid lines have supporting sources. Dashed lines show editorial or thematic connections. The map can take you beyond your filters. Close it to return to the filtered list. Refreshing, drawing again or choosing a new starting point resets the trail. |
-| Get daily picks | **今日发现** offers three picks and explains why. Mark a find **有惊喜** (Surprising), **值得再访** (Worth revisiting) or **早就知道** (Already knew it) to shape future picks. |
-| Save a find | Click the bookmark to add it to **收藏夹** (Favorites). Choose **稍后体验** (Try later) or **不感兴趣** (Not interested). Under **标记** (Marks), open the item and click the same mark to undo it. Hidden items remain searchable. |
-| Retrace your steps | **足迹** (History) records when you clicked through to another site. It cannot tell whether the page loaded. |
+| Find something unexpected | **Surprise Me** picks from your current results. Read the suggested activity and verification notes, then choose **Visit site** to visit the original site. |
+| Narrow the list | Search in English or Chinese, click a tag, or use **Filters** to combine language, type, category and trail. Try **New**, **Start here**, **Unexpected** or **Tested**. |
+| Follow a connection | On **Treasure map**, solid lines have supporting sources. Dashed lines show editorial or thematic connections. The map can take you beyond your filters. Close it to return to the filtered list. Refreshing, drawing again or choosing a new starting point resets the trail. |
+| Get daily picks | **Daily** offers three picks and explains why. Mark a find **Surprising**, **Worth revisiting** or **Already knew it** to shape future picks. |
+| Save a find | Click the bookmark to add it to **Saved**. Choose **Try later** or **Not interested**. Under **Marks**, open the item and click the same mark to undo it. Hidden items remain searchable. |
+| Retrace your steps | **History** records when you clicked through to another site. It cannot tell whether the page loaded. |
 
 ## Your data
 
-Personalization is on by default. Only explicit feedback shapes **今日发现**. Without feedback, picks rotate daily. Turning **个性化** off there keeps hidden items hidden. [How recommendations work](docs/preferences.md)
+Personalization is on by default. Only explicit feedback shapes **Daily**. Without feedback, picks rotate daily. Turning **Personalize** off there keeps hidden items hidden. [How recommendations work](docs/preferences.md)
 
-Bookmarks, history, marks and settings stay in your browser. The live site, local server and offline file have separate storage. Before switching browsers or clearing data, open **数据与备份** at the top right and select **导出 JSON**. Use **合并备份** to merge a backup. The merge keeps both sets of bookmarks and visits, the latest action for each mark and the current device’s personalization setting. An older backup can restore deleted bookmarks. Avoid editing in multiple tabs.
+Bookmarks, history, marks and settings stay in your browser. The live site, local server and offline file have separate storage. Before switching browsers or clearing data, open **Data and backup** at the top right and select **Export JSON**. Use **Merge backup** to merge a backup. The merge keeps both sets of bookmarks and visits, the latest action for each mark and the current device’s personalization setting. An older backup can restore deleted bookmarks. Avoid editing in multiple tabs.
 
 [GitHub Pages logs visitor IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
@@ -93,6 +97,7 @@ The collector saves changes and rebuilds `data/discovery/inbox.jsonl`. It report
 - Append a new JSONL file to [the candidate records](data/candidates/). Preserve line order because routes reference filenames and line numbers. Record sources, redirects, dates, access conditions and reasons for both selections and rejections.
 - Read supporting first-party material before selecting a resource. Add a Chinese title, tags, an activity and verification limits. Follow the [example](data/candidates/trail_science.jsonl) and use the next positive integer for `edition`. The highest selected edition appears under New.
 - Add the record to one [route](data/catalog/routes.json) with at least three distinct resources. Document [evidence and relationship types](docs/round3.md). Rebuild the queue offline to remove known URLs and confirmed redirects.
+- Add English card text under its stable resource ID in [entries.en.json](data/catalog/entries.en.json). Translate new filter terms, trails and connection notes in [terms.en.json](data/catalog/terms.en.json). The build checks both files before publishing.
 - Edit the source data, [collector](src/collector/) or [site](src/site/), then rebuild and run the [tests](tests/). The build regenerates `resources.json`, `counts.md`, `treasures.md` and the HTML.
 
 </details>
