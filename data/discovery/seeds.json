@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://dailyportalz.jp/feed/headline",
+    "name": "デイリーポータルZ",
+    "kind": "rss",
+    "lang": "日语",
+    "topic": "日常观察与个人实验"
+  },
+  {
+    "url": "https://publicdomainreview.org/rss.xml",
+    "name": "The Public Domain Review",
+    "kind": "rss",
+    "lang": "英语",
+    "topic": "罕见图像与公共领域档案"
+  },
+  {
+    "url": "https://www.freegameplanet.com/feed/",
+    "name": "Free Game Planet",
+    "kind": "rss",
+    "lang": "英语",
+    "topic": "独立游戏机制与可玩原型"
+  },
+  {
+    "url": "https://ooh.directory/blogs/arts/games/",
+    "name": "ooh.directory · 游戏",
+    "kind": "ooh",
+    "lang": "英语",
+    "topic": "游戏作者与长期写作"
+  },
+  {
+    "url": "https://ooh.directory/blogs/uncategorizable/completionists/",
+    "name": "ooh.directory · 穷尽一题的人",
+    "kind": "ooh",
+    "lang": "英语",
+    "topic": "长期个人项目，复核首期同一目录"
+  }
+]

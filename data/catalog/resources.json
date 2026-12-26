@@ -1,0 +1,3960 @@
+[
+  {
+    "name": "An Interactive Introduction to Fourier Transforms",
+    "url": "https://www.jezzamon.com/fourier/zh-cn.html",
+    "source": "https://www.jezzamon.com/fourier/",
+    "trail": "示波器方波 → 联想到傅里叶合成 → Jez Swanson 原文 → 中文译本",
+    "strategy": "关联",
+    "check": "实测",
+    "final": "https://www.jezzamon.com/fourier/zh-cn.html",
+    "evidence": "中文页署名杜尚明翻译。在周转圆末尾的手绘板从左下向右上画斜线，左侧出现红色线段，右侧出现相连的浅蓝旋转圆组。",
+    "selected": true,
+    "reason": "拿自己的手绘线条当输入，能比较哪些细节在只保留少量频率时还看得出来。",
+    "zh": "用圆圈重画一条线",
+    "summary": "从方波、手绘波形一路走到旋转的圆，直观理解傅里叶分解。",
+    "tip": "画一条带尖角的线，缓慢增加正弦波数量，注意最晚还原的是哪一段。",
+    "category": "数学",
+    "type": "交互",
+    "tags": [
+      "波形",
+      "傅里叶",
+      "可视化"
+    ],
+    "author": "Jez Swanson，杜尚明译",
+    "access": "正文可直接阅读，其他费用与注册要求未知",
+    "limit": "已实测手绘和周转圆显示，未试听。",
+    "lang": "中文",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "code": "https://github.com/Jezzamonn/fourier",
+    "record": "science:16",
+    "id": "d80d8dd726889520",
+    "domain": "www.jezzamon.com",
+    "canonical": "https://www.jezzamon.com/fourier/zh-cn.html",
+    "paths": [
+      "science:16"
+    ],
+    "pick": "优先体验",
+    "route": "从声音到形状",
+    "related": [
+      "23c18fbce1b1bfea",
+      "ee712ec0b133d801"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "一条线可以由旋转的圆描出，也可以只靠两种颜色的边界浮现。",
+        "id": "ba8879c4e8a2b702"
+      },
+      {
+        "id": "23c18fbce1b1bfea",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "ee712ec0b133d801",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "鉄蓋の殿堂",
+    "url": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+    "source": "日本 全国 マンホール 蓋 写真 趣味 個人 コレクション 図鑑",
+    "trail": "日语搜民间井盖图鉴 → 个人散步相册 → 神户市供水设施",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+    "evidence": "从目录进入 https://osampo2001.sakura.ne.jp/futa/sui_kobe1.html ，神户的电送路线井盖有 2017 和 2022 年拍摄记录，作者还比较了卡爪与外铰链。",
+    "selected": true,
+    "reason": "井盖成了给市政设施断代的线索。作者把铭文字样、标记含义和推测年代分别交代，适合照着给自己的街区做一本图鉴。",
+    "zh": "铁盖殿堂",
+    "summary": "日本街头观察者为老井盖编目，从铸铁纹样追到地下管线和城市供水史。",
+    "tip": "从「神戸市１ 上水１」开始，试着只凭盖子的铰链和字样分辨用途。",
+    "category": "城市观察",
+    "lang": "日语",
+    "type": "档案",
+    "tags": [
+      "井盖",
+      "工业史",
+      "街拍"
+    ],
+    "author": "お散歩 Photo Album",
+    "access": "图文公开可读，无需登录；其他费用未知",
+    "limit": "已读目录与神户条目，未逐张查看原图或独立核实断代。",
+    "region": "日本",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:1",
+    "id": "1108d41339b8cbf4",
+    "domain": "osampo2001.sakura.ne.jp",
+    "canonical": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+    "paths": [
+      "languages:1"
+    ],
+    "pick": "优先体验",
+    "route": "城市表面之下",
+    "related": [
+      "caf964f47784455f",
+      "6eee47773d7c4aa8"
+    ],
+    "connections": [
+      {
+        "kind": "原站链接",
+        "note": "井盖相册顶部的 FACES 通往站长收集的街头人脸。",
+        "proof": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+        "verified": "2026-12-26",
+        "id": "caf964f47784455f"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "同一条步行路线，低头记录井盖，抬头就能记录花色。",
+        "id": "6d526c310529b048"
+      },
+      {
+        "id": "6eee47773d7c4aa8",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "River Runner Global",
+    "url": "https://river-runner-global.samlearner.com/",
+    "source": "river visualization drainage map drop water global river runner Sam Learner Github",
+    "trail": "船体与水 → 雨滴径流 → 全球版项目与开源说明",
+    "strategy": "关联",
+    "check": "已读",
+    "final": "https://river-runner-global.samlearner.com/",
+    "evidence": "地图页未抽取到正文。阅读前端仓库和 https://ksonda.github.io/global-river-runner/ ，说明假定雨水进入河网，按地形推测去向，可能偏离真实河道。",
+    "selected": true,
+    "reason": "用一个落点将山脊、流域和河口联系起来，也把地图模型的假设摆在读者眼前。",
+    "zh": "跟着一滴雨去旅行",
+    "summary": "在世界地图上选一处落点，模拟雨滴经河网抵达湖泊或海洋的路径。",
+    "tip": "在分水岭两侧各选一个接近的点，比较终点会不会落进不同海域。",
+    "category": "地图",
+    "type": "交互",
+    "tags": [
+      "河流",
+      "地形",
+      "水文",
+      "开源"
+    ],
+    "author": "Sam Learner、Dave Blodgett、Kyle Onda、Ben Webb",
+    "access": "地图入口可访问，接口费用及注册条件未知",
+    "limit": "已读项目说明，未实测路线播放，河道推算存在误差。",
+    "lang": "英语",
+    "code": "https://github.com/sdl60660/river-runner",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:39",
+    "id": "768983e2a281d963",
+    "domain": "river-runner-global.samlearner.com",
+    "canonical": "https://river-runner-global.samlearner.com/",
+    "paths": [
+      "science:39"
+    ],
+    "pick": "优先体验",
+    "route": "一滴水的旅程",
+    "related": [
+      "a5c8dc654578b848",
+      "4a336379bf70017c"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "地图围绕一个点展开，试着换个问题。站在这里能看多远？一滴雨从这里能走多远？",
+        "id": "26ab16ecc45f8774"
+      },
+      {
+        "id": "a5c8dc654578b848",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      },
+      {
+        "id": "4a336379bf70017c",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      }
+    ]
+  },
+  {
+    "name": "The Unknown",
+    "url": "https://unknownhypertext.com/",
+    "source": "https://emshort.blog/category/reviews/",
+    "trail": "互动小说作者 Emily Short 的评论 → 小说原站 → 同一段落的两条路径",
+    "strategy": "链接",
+    "check": "实测",
+    "final": "https://unknownhypertext.com/",
+    "evidence": "点标题到 unknown.htm，再从同一页分别点 mental map 和 memory，落到 hypertext.htm 的空间比喻与 memory.htm 的自我叙事，两页各有新分支。",
+    "selected": true,
+    "reason": "它把“你不知道的东西有没有形状”写进可点击的句子，点不同的词就能走出两条思路。",
+    "zh": "未知之书",
+    "summary": "几位作者合写的超文本小说，你可以从句子里选词，跳去不同段落。",
+    "tip": "点击标题，分别沿 mental map 和 memory 走两步，看看两条线是否相交。",
+    "category": "互动叙事",
+    "lang": "英语",
+    "type": "交互",
+    "tags": [
+      "网页文学",
+      "数字考古",
+      "分支叙事"
+    ],
+    "author": "William Gillespie、Scott Rettberg、Dirk Stratton 与 Frank Marquardt",
+    "access": "已试路径免费且无需注册",
+    "limit": "实测标题和两条超链接分支，未遍历全书，部分内容涉及成人话题。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:29",
+    "id": "7d73e016a762c796",
+    "domain": "unknownhypertext.com",
+    "canonical": "https://unknownhypertext.com/",
+    "paths": [
+      "indie:29"
+    ],
+    "pick": "优先体验",
+    "route": "在故事里岔路",
+    "related": [
+      "20474aca613a38b3",
+      "267c186b77747cbf"
+    ],
+    "connections": [
+      {
+        "id": "20474aca613a38b3",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "267c186b77747cbf",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "PalDat",
+    "url": "https://www.paldat.org/en/",
+    "source": "atlas of pollen grains microscopy database searchable species Europe paldat",
+    "trail": "开源显微镜 → 显微图像库 → 花粉形态学",
+    "strategy": "关联",
+    "check": "实测",
+    "final": "https://www.paldat.org/en/",
+    "evidence": "从首页进入 Cryptanthus bromelioides 的记录，读到 51–100 µm 大小分组、单沟与网状纹饰。条目 https://www.paldat.org/pub/Cryptanthus_bromelioides/306770",
+    "selected": true,
+    "reason": "同一物种的花粉按形状、萌发孔和表面纹饰拆开描述，连尚无记录的字段都清楚留空，适合观察小众学科如何组织知识。",
+    "zh": "花粉的微型肖像库",
+    "summary": "以植物物种为入口，比较花粉颗粒的外形、尺寸与表面纹理。",
+    "tip": "任选一个物种，先看 Shape, Size and Aperture，再读 SEM 一栏，区分轮廓和表面纹理。",
+    "category": "自然",
+    "type": "档案",
+    "tags": [
+      "花粉",
+      "显微镜",
+      "植物",
+      "数据库"
+    ],
+    "author": "维也纳大学结构与功能植物学研究人员",
+    "access": "在线查阅免费，浏览样本无需登录，发布数据需免费注册",
+    "limit": "已从首页打开一条物种记录并查到形态参数，未试高级搜索和下载。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:17",
+    "id": "12db21c3b4403df9",
+    "domain": "www.paldat.org",
+    "canonical": "https://www.paldat.org/en/",
+    "paths": [
+      "science:17"
+    ],
+    "pick": "优先体验",
+    "route": "看见更小的世界",
+    "related": [
+      "6b9c29bdcecf76b9",
+      "6d526c310529b048"
+    ],
+    "connections": [
+      {
+        "id": "6b9c29bdcecf76b9",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "6d526c310529b048",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Mi Arbol · La Ruta Frutal",
+    "url": "https://miarbol.ar/trees?collection=frutales",
+    "source": "mapa colaborativo árboles frutales urbanos Buenos Aires fruta libre web",
+    "trail": "西语搜布宜诺斯艾利斯果树地图 → 城市果树清单 → 单株档案",
+    "strategy": "检索",
+    "check": "实测",
+    "final": "https://miarbol.ar/trees?collection=frutales",
+    "evidence": "果树集合页面显示 6,999 株。点击第一条 Naranjo amargo 后进入 https://miarbol.ar/trees/520326 ，看到 Citrus aurantium、树高 4.0、直径 32.0 及暂无社区照片提示。",
+    "selected": true,
+    "reason": "连一株普通酸橙都有单独地址与稳定编号。树种名称、尺寸和社区照片入口并排，能直接拿来思考如何给街区建微型博物馆。",
+    "zh": "城市果树寻踪",
+    "summary": "沿着布宜诺斯艾利斯的果树目录走到单株档案，看看哪条街有酸橙、橘树与李树。",
+    "tip": "先打开一株 Naranjo amargo，再返回找 Mandarino，比较它们的树高和直径。",
+    "category": "城市自然",
+    "lang": "西班牙语",
+    "type": "档案",
+    "tags": [
+      "树木",
+      "城市",
+      "开放数据"
+    ],
+    "author": "Mi Arbol",
+    "access": "清单及单株页公开免登录，上传照片需登录，其他费用未知",
+    "limit": "实测从果树集合打开单株详情，未操作地图缩放、定位或上传。",
+    "region": "阿根廷",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:24",
+    "id": "15e7962bc14d59a0",
+    "domain": "miarbol.ar",
+    "canonical": "https://miarbol.ar/trees?collection=frutales",
+    "paths": [
+      "languages:24"
+    ],
+    "pick": "优先体验",
+    "route": "看见更小的世界",
+    "related": [
+      "6d526c310529b048",
+      "4d1d6b22c76552ba"
+    ],
+    "connections": [
+      {
+        "id": "6d526c310529b048",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "4d1d6b22c76552ba",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "空想だけで地図をつくる男",
+    "url": "https://www.1101.com/chirijin/2018-11-30.html",
+    "source": "架空地図 まち 街 歴史 作者 手描き 地図 個人 サイト 空想地図 中村市",
+    "trail": "用日语按作者寻找虚构城市 → 2018 年今和泉隆行访谈第一回",
+    "strategy": "作者",
+    "check": "已读",
+    "final": "https://www.1101.com/chirijin/2018-11-30.html",
+    "evidence": "作者说中村市读作なごむるし，设定人口 156 万，位于虚构首都西京市南方 30 公里，连超市标志也由他设计。",
+    "selected": true,
+    "reason": "从连锁店商标到首都距离都有设定，很适合观察一个人如何用日常细节让整座虚构城市显得可信。",
+    "zh": "一座不存在的中村市",
+    "summary": "从七岁开始画想象地图的今和泉隆行，向采访者讲解自己虚构城市里的生活细节。",
+    "tip": "在访谈找「ロゴマーク」，再往下读人口和首都距离，猜猜哪一处先让你信以为真。",
+    "category": "虚拟世界",
+    "lang": "日语",
+    "type": "阅读",
+    "tags": [
+      "虚构地理",
+      "个人工程",
+      "城市设计"
+    ],
+    "author": "ほぼ日刊イトイ新聞 / 今和泉隆行",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已读访谈第一回，未测试专题配套的滚动地图。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:37",
+    "id": "bfbf8c9507672f11",
+    "domain": "www.1101.com",
+    "canonical": "https://www.1101.com/chirijin/2018-11-30.html",
+    "paths": [
+      "indie:37"
+    ],
+    "pick": "优先体验",
+    "route": "地图之外",
+    "related": [
+      "736d7c490440dd45",
+      "90472912b9b22783"
+    ],
+    "connections": [
+      {
+        "id": "736d7c490440dd45",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "90472912b9b22783",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "Naval Architecture",
+    "url": "https://ciechanow.ski/naval-architecture/",
+    "source": "https://ciechanow.ski/archives/",
+    "trail": "Ciechanowski 个人档案 → 2021 年造船篇",
+    "strategy": "作者",
+    "check": "实测",
+    "final": "https://ciechanow.ski/naval-architecture/",
+    "evidence": "文章用两根滑杆分别表示风和船体比例，白线是浮力与重力作用线间的水平距离。浏览器点选宽船体及侧风预设时，船体轻微倾斜。将灰色比例滑杆从左端拖至右端，再把蓝色风力杆拉回中间，观察到高窄船横倒在水面。",
+    "selected": true,
+    "reason": "同样撤去侧风，船可能回正，也可能继续翻倒。读者能用力臂的方向解释这件事。",
+    "zh": "一艘船为什么会翻",
+    "summary": "从装水的针筒一路推到大船在侧风中如何保持平衡。",
+    "tip": "找到调风速和船体比例的演示，固定风速，换一次宽矮船和瘦高船，再停风。",
+    "category": "物理",
+    "type": "交互",
+    "tags": [
+      "流体",
+      "船舶",
+      "力学"
+    ],
+    "author": "Bartosz Ciechanowski",
+    "access": "正文可直接阅读，其他费用与注册要求未知",
+    "limit": "实测侧风下改变船体比例与回中，未逐一操作其他章节。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "firstReview": {
+      "check": "已读",
+      "evidence": "文章用两根滑杆分别表示风和船体比例，白线是浮力与重力作用线间的水平距离。",
+      "limit": "已读船体稳定性讲解，未操作滑杆。"
+    },
+    "record": "science:1",
+    "id": "407c56295a8f103c",
+    "domain": "ciechanow.ski",
+    "canonical": "https://ciechanow.ski/naval-architecture/",
+    "paths": [
+      "science:1"
+    ],
+    "pick": "优先体验",
+    "route": "一滴水的旅程",
+    "related": [
+      "99814af8fcf06fba",
+      "eada32bda5bb1077"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "Bartosz Ciechanowski 的作品年表中有 Mechanical Watch 与 Naval Architecture。",
+        "proof": "https://ciechanow.ski/archives/",
+        "verified": "2026-12-26",
+        "id": "fc82a313da7b0f50"
+      },
+      {
+        "id": "99814af8fcf06fba",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      },
+      {
+        "id": "eada32bda5bb1077",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      }
+    ]
+  },
+  {
+    "name": "山海述异 · 母题流转地图",
+    "url": "https://www.shanhaishuyi.com/motifs/map/",
+    "source": "https://www.shanhaishuyi.com/gallery/",
+    "trail": "中文搜妖怪图鉴 → 古画图鉴 → 母题流转 → 站点审校说明",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://www.shanhaishuyi.com/motifs/map/",
+    "evidence": "页面把小红帽与老虎外婆放在同一组，标记六个故事、三地；另列羽衣天女等母题。https://www.shanhaishuyi.com/about/ 区分待校对、已审校和已校勘。",
+    "selected": true,
+    "reason": "把听惯的童话和陌生地区的传说放在同一条探索路线上。适合发现相似叙事，地图上的先后关系本身不能证明真实传播路线。",
+    "zh": "小红帽与老虎外婆",
+    "summary": "按共同的故事母题跨越欧亚，查找不同地区的民间故事版本。",
+    "tip": "试选「小红帽与老虎外婆」，沿时间轴比较各地版本，再回原文看审校状态。",
+    "category": "民间传说",
+    "lang": "中文",
+    "type": "交互",
+    "tags": [
+      "民俗",
+      "故事地图",
+      "比较文学"
+    ],
+    "author": "山海述异",
+    "access": "索引和说明公开免登录，其他费用未知",
+    "limit": "已读母题索引与站方说明，未拖动时间轴，未逐条核对原典。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:41",
+    "id": "f48a77c635bc611e",
+    "domain": "www.shanhaishuyi.com",
+    "canonical": "https://www.shanhaishuyi.com/motifs/map/",
+    "paths": [
+      "languages:41"
+    ],
+    "pick": "优先体验",
+    "route": "日常事物考古",
+    "related": [
+      "dfc151ebb61a2f74",
+      "c51f473da3be18b4"
+    ],
+    "connections": [
+      {
+        "id": "dfc151ebb61a2f74",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "c51f473da3be18b4",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "Querencia",
+    "url": "https://pueblo.plazuela.es/",
+    "source": "juego en línea adivinar pueblo España geografía pueblos juego mapas fotos España diario",
+    "trail": "西语搜每日猜村镇 → 游戏说明 → 常见问题",
+    "strategy": "检索",
+    "check": "实测",
+    "final": "https://pueblo.plazuela.es/",
+    "evidence": "规则给出 Málaga 示例。https://pueblo.plazuela.es/preguntas-frecuentes 说明每天最多猜六次，只有共享至少 50 米边界才算相邻。浏览器进入 Juega hoy，在第 20 题选择 Girona。第 1 次反馈显示西南 22 km、A 5 municipios，解锁人口与面积提示。",
+    "selected": true,
+    "reason": "它同时反馈公里数和还隔几个市镇。把地理距离和穿越边界的次数放在一起，很快就能发现行政区划的尺度差异。",
+    "zh": "六次机会猜西班牙市镇",
+    "summary": "根据轮廓、方向、距离和相隔市镇数，推测每日隐藏的一个西班牙市镇。",
+    "tip": "先看以 Málaga 为谜底的例子，再开一局，试试公里数变小的时候还隔多少个市镇。",
+    "category": "地理游戏",
+    "lang": "西班牙语",
+    "type": "游戏",
+    "tags": [
+      "推理",
+      "地图",
+      "每日挑战"
+    ],
+    "author": "Plazuela",
+    "access": "官方说明网页免费免注册，有广告",
+    "limit": "实测一轮猜测反馈，未猜完整局或核验跨日更新。",
+    "region": "西班牙",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "firstReview": {
+      "check": "已读",
+      "evidence": "规则给出 Málaga 示例。https://pueblo.plazuela.es/preguntas-frecuentes 说明每天最多猜六次，只有共享至少 50 米边界才算相邻。",
+      "limit": "已读规则和示例，未实际提交猜测或验证每日更新。"
+    },
+    "record": "languages:26",
+    "id": "0f0d6477ded21324",
+    "domain": "pueblo.plazuela.es",
+    "canonical": "https://pueblo.plazuela.es/",
+    "paths": [
+      "languages:26"
+    ],
+    "pick": "优先体验",
+    "route": "地图之外",
+    "related": [
+      "baeb61f970cbf024",
+      "ba8879c4e8a2b702"
+    ],
+    "connections": [
+      {
+        "kind": "原站链接",
+        "note": "市镇游戏页脚的 Plazuela 栏有 Dichoso，跟过去就能猜谚语。",
+        "proof": "https://pueblo.plazuela.es/",
+        "verified": "2026-12-26",
+        "id": "eff0e5b768f94ffc"
+      },
+      {
+        "id": "baeb61f970cbf024",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "ba8879c4e8a2b702",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "Virtual Oscilloscope",
+    "url": "https://academo.org/demos/virtual-oscilloscope/",
+    "source": "https://academo.org/",
+    "trail": "Academo 首页 → 站方演示作品 → 虚拟示波器",
+    "strategy": "作者",
+    "check": "实测",
+    "final": "https://academo.org/demos/virtual-oscilloscope/",
+    "evidence": "项目说明写着 200 Hz，本次浏览器打开实际为 250 Hz。切换方波并设为每格 500 微秒后，高低电平各占四格。",
+    "selected": true,
+    "reason": "不接硬件就有可复现的起始信号，适合把抽象的频率换算成屏幕上的周期。",
+    "zh": "口袋示波器",
+    "summary": "用内置信号在网页上练习辨认波形和周期。",
+    "tip": "选择 250 Hz 方波，把时基调到每格 500 微秒，数一数一个周期跨几格。",
+    "category": "物理",
+    "type": "交互",
+    "tags": [
+      "波形",
+      "电子",
+      "声音"
+    ],
+    "author": "Academo",
+    "access": "免费、无需注册（站点首页说明）",
+    "limit": "已用内置信号实测，未启用麦克风。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:3",
+    "id": "23c18fbce1b1bfea",
+    "domain": "academo.org",
+    "canonical": "https://academo.org/demos/virtual-oscilloscope/",
+    "paths": [
+      "science:3"
+    ],
+    "pick": "优先体验",
+    "route": "从声音到形状",
+    "related": [
+      "772c5d5a984c130d",
+      "d80d8dd726889520"
+    ],
+    "connections": [
+      {
+        "kind": "原站链接",
+        "note": "虚拟示波器开头的 online spectrum analyser 通往频谱分析器。",
+        "proof": "https://academo.org/demos/virtual-oscilloscope/",
+        "verified": "2026-12-26",
+        "id": "772c5d5a984c130d"
+      },
+      {
+        "id": "d80d8dd726889520",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "NEONSIGNS.HK 探索霓虹",
+    "url": "https://www.neonsigns.hk/lost-and-featured-neon/",
+    "source": "濒危 行业 老招牌 手写字 香港 霓虹灯 招牌 保育 地圖 圖庫 字體",
+    "trail": "繁体中文搜香港老招牌保育 → 探索霓虹 → 又一山人作品",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://www.neonsigns.hk/lost-and-featured-neon/",
+    "evidence": "原站提示留意霓虹玻璃管和 LED 灯泡的区别。从专题进入 https://www.neonsigns.hk/my-neon-city/stanley-wong/ ，读到观塘同仁街重建与仁安大押将离开原区的文字。",
+    "selected": true,
+    "reason": "把一件平面设计放回原来的街头，艺术家讲出有些招牌为何随社区重建一起消失。站方也注明作品可有虚构成分。",
+    "zh": "正在消失的香港霓虹",
+    "summary": "从旧招牌的字形、制作方法与创作者的街区记忆，重看香港夜景。",
+    "tip": "在「我的霓虹城市」找到又一山人写仁安大押的作品，看看招牌图像与街名怎样互相呼应。",
+    "category": "城市观察",
+    "lang": "中文",
+    "type": "档案",
+    "tags": [
+      "霓虹",
+      "招牌",
+      "街道"
+    ],
+    "author": "M+",
+    "access": "专题与作品页公开免登录，其他费用未知",
+    "limit": "已读专题及作品文字，未操作地图或核实招牌现状。",
+    "region": "香港",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:40",
+    "id": "7dae1afefdf7c0e3",
+    "domain": "www.neonsigns.hk",
+    "canonical": "https://www.neonsigns.hk/lost-and-featured-neon/",
+    "paths": [
+      "languages:40"
+    ],
+    "pick": "优先体验",
+    "route": "像素的另一生",
+    "related": [
+      "479bc75b7c2ab919",
+      "198d930f37ef940a"
+    ],
+    "connections": [
+      {
+        "id": "479bc75b7c2ab919",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "198d930f37ef940a",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "SineRider",
+    "url": "https://sinerider.com/",
+    "source": "https://news.ycombinator.com/item?id=32521395",
+    "trail": "Show HN 青少年制作的数学游戏 → 游戏 → Hack Club 源码",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://sinerider.com/",
+    "evidence": "游戏页面有目标、方程重置和雪橇选项，仓库说明项目由 Hack Club 青少年合作完成，AGPL-3.0 许可。",
+    "selected": true,
+    "reason": "把改函数变成改滑道，斜率、落点和过关目标能在同一场景里思考。",
+    "zh": "用函数画雪道",
+    "summary": "写下方程，为雪橇设计一条穿过目标的路线。",
+    "tip": "先试一条直线，观察会错过哪个目标，再换成抛物线调整最低点。",
+    "category": "数学",
+    "type": "游戏",
+    "tags": [
+      "函数",
+      "独立游戏",
+      "开源"
+    ],
+    "author": "Hack Club",
+    "access": "可访问游戏入口，收费及注册条件未知",
+    "limit": "已核对页面控件和开源说明，未运行关卡。",
+    "lang": "英语",
+    "code": "https://github.com/hackclub/sinerider",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:36",
+    "id": "baeb61f970cbf024",
+    "domain": "sinerider.com",
+    "canonical": "https://sinerider.com/",
+    "paths": [
+      "science:36"
+    ],
+    "pick": "优先体验",
+    "route": "地图之外",
+    "related": [
+      "26ab16ecc45f8774",
+      "0f0d6477ded21324"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "让规则决定形状。单词的长度堆出一座塔，函数的曲线铺成一条雪道。",
+        "id": "d7e4fa66b08408ba"
+      },
+      {
+        "id": "26ab16ecc45f8774",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "0f0d6477ded21324",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "muso.fm",
+    "url": "https://muso.fm/",
+    "source": "https://news.ycombinator.com/item?id=30441847",
+    "trail": "2022 年电台讨论 → 制作者自荐 → 首页本周电台 → KCSM Jazz 近期曲目",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://muso.fm/",
+    "evidence": "从首页进入 https://muso.fm/station/kcsm-jazz ，可见 San Mateo 地点和爵士分支说明。本次读取的近期播放快照中有 Bokani Dyer 的 Vuvuzela，列表会变化。",
+    "selected": true,
+    "reason": "示例台 KCSM 的近期曲目旁有演奏者入口，可以从一家地方台的选曲反向寻找陌生乐手。",
+    "zh": "独立电台选曲簿",
+    "summary": "按地点与音乐风格整理独立电台，部分电台有最近播放记录和乐手索引。",
+    "tip": "搜 KCSM Jazz，打开 Played recently，从一位不认识的乐手继续找。",
+    "category": "声音",
+    "lang": "英语",
+    "type": "档案",
+    "tags": [
+      "爵士",
+      "广播",
+      "音乐发现"
+    ],
+    "author": "muso.fm",
+    "access": "KCSM 页注明免费免注册收听，其他台条件未知",
+    "limit": "已打开 KCSM 的曲目单，未试听或测试收藏。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:6",
+    "id": "4bd3badba7a93367",
+    "domain": "muso.fm",
+    "canonical": "https://muso.fm/",
+    "paths": [
+      "indie:6"
+    ],
+    "pick": "优先体验",
+    "route": "从声音到形状",
+    "related": [
+      "da653cf1154fdc1e",
+      "ca089c052ed1c0c2"
+    ],
+    "connections": [
+      {
+        "id": "da653cf1154fdc1e",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "ca089c052ed1c0c2",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "Virtual Microscope · Apollo Lunar Missions",
+    "url": "https://www.virtualmicroscope.org/collections/apollo",
+    "source": "https://www.virtualmicroscope.org/collections",
+    "trail": "显微镜 → 岩石薄片 → Virtual Microscope 馆藏 → 阿波罗登月采样",
+    "strategy": "关联",
+    "check": "已读",
+    "final": "https://www.virtualmicroscope.org/collections/apollo",
+    "evidence": "由 Apollo 11 进入 10003 样本，说明页写明分析前重 213 克、约 39 亿年，含富长石捕虏体。点 Microscope 后只读到查看器入口。",
+    "selected": true,
+    "reason": "一次点击能把宏大的登月叙事缩小到一块有编号、有重量、有显微结构说明的玄武岩。",
+    "zh": "把月岩放到显微镜下",
+    "summary": "翻阅六次载人登月带回的岩石制成的 570 多份虚拟显微样本。",
+    "tip": "进入 Apollo 11，找 10003 号玄武岩，先读 Fact sheet，再按提示到 Microscope 的 rotation 2 里尝试寻找富长石的包体。",
+    "category": "天文",
+    "type": "档案",
+    "tags": [
+      "月球",
+      "地质",
+      "显微镜",
+      "数据库"
+    ],
+    "author": "The Open University 与 NASA 约翰逊航天中心",
+    "access": "开放教育资源，浏览档案未要求登录，查看器条件未知",
+    "limit": "已查到具体岩样档案，显微查看器未完成渲染核验。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:18",
+    "id": "4a336379bf70017c",
+    "domain": "www.virtualmicroscope.org",
+    "canonical": "https://www.virtualmicroscope.org/collections/apollo",
+    "paths": [
+      "science:18"
+    ],
+    "pick": "优先体验",
+    "route": "一滴水的旅程",
+    "related": [
+      "768983e2a281d963",
+      "99814af8fcf06fba"
+    ],
+    "connections": [
+      {
+        "id": "768983e2a281d963",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      },
+      {
+        "id": "99814af8fcf06fba",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      }
+    ]
+  },
+  {
+    "name": "Horizon Web Editor (unofficial)",
+    "url": "https://cyrilsli.github.io/luminator-web/",
+    "source": "https://512kb.club/",
+    "trail": "512KB Club → 固定种子 20261226 无放回抽样",
+    "strategy": "随机",
+    "check": "实测",
+    "final": "https://cyrilsli.github.io/luminator-web/",
+    "evidence": "在 16×160 默认画板的第一行输入 TREASURE，预览立即以黑底琥珀色点阵显示完整单词。",
+    "selected": true,
+    "reason": "在固定像素里同时表达线路和目的地，字体宽度一下就成了具体的设计约束。",
+    "zh": "公交点阵牌编辑器",
+    "summary": "在像素有限的车头显示屏上排字，安排多屏轮播。",
+    "tip": "在第一行输入 TREASURE，缩窄屏幕后换一种字体，试着把单词重新塞回去。",
+    "category": "创意工具",
+    "type": "工具",
+    "tags": [
+      "像素",
+      "公交",
+      "字体"
+    ],
+    "author": "CyrilSLi",
+    "limit": "实测文字预览，未测试导出或分享。非官方模拟，作者声明不供实体设备使用。",
+    "lang": "英语",
+    "access": "文字编辑无需注册或付费，其他功能未知",
+    "code": "https://github.com/CyrilSLi/luminator-web",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "directories:156",
+    "id": "198d930f37ef940a",
+    "domain": "cyrilsli.github.io",
+    "canonical": "https://cyrilsli.github.io/luminator-web/",
+    "paths": [
+      "directories:156"
+    ],
+    "pick": "意外发现",
+    "route": "像素的另一生",
+    "related": [
+      "7dae1afefdf7c0e3",
+      "459419a5ba040eb6"
+    ],
+    "connections": [
+      {
+        "id": "7dae1afefdf7c0e3",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "459419a5ba040eb6",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "Dot Matrix Synth",
+    "url": "https://qotile.net/dotmatrix.html",
+    "source": "https://www.qotile.net/",
+    "trail": "2006 年动图展 → Paul Slocum → 自制乐器 → 2003 年针式打印机改造",
+    "strategy": "作者",
+    "check": "已读",
+    "final": "https://www.qotile.net/dotmatrix.html",
+    "evidence": "作者写明改写 Epson LQ-500 的固件，用不同频率驱动打印头发声，还做了带按钮控制盒的现场演出版本。",
+    "selected": true,
+    "reason": "打印机最惹人烦的噪声成了音源。对比控制盒和展厅版本，能看到同一台机器如何适应不同观众。",
+    "zh": "针式打印机合成器",
+    "summary": "Paul Slocum 改写老打印机的固件，让针式打印头按不同频率振动发声。",
+    "tip": "找文中三种版本，想想演奏者和美术馆分别需要什么样的控制方式。",
+    "category": "硬件创作",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "实验乐器",
+      "旧设备",
+      "声音艺术"
+    ],
+    "author": "Paul Slocum",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "读过作者的项目记录，未试听、下载或操作硬件。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:24",
+    "id": "ca089c052ed1c0c2",
+    "domain": "www.qotile.net",
+    "canonical": "https://www.qotile.net/dotmatrix.html",
+    "paths": [
+      "indie:24"
+    ],
+    "pick": "意外发现",
+    "route": "从声音到形状",
+    "related": [
+      "4bd3badba7a93367",
+      "772c5d5a984c130d"
+    ],
+    "connections": [
+      {
+        "id": "4bd3badba7a93367",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "772c5d5a984c130d",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "ダム便覧 · ダムインタビュー（9）",
+    "url": "https://dambinran.damnet.or.jp/columns/298497/",
+    "source": "個人 サイト ダム便覧 ダムカード ダム写真 放流 写真 愛好家",
+    "trail": "日语搜水坝爱好者 → 日本水坝协会 → 站长访谈",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://dambinran.damnet.or.jp/columns/298497/",
+    "evidence": "受访者讲述自己如何从猫咪主页转向水坝摄影，还记得给协会发邮件问到船明水坝的坝高为 24.5 米。文中按地区列出出发前查阅的个人站。",
+    "selected": true,
+    "reason": "同好的一句话就能打开一串搜索引擎不容易排在一起的旧网页。沿着受访者行前做功课的顺序，可以复原一小片个人互联网。",
+    "zh": "从猫咪主页到追坝人",
+    "summary": "一位爱好者回忆他如何走上拍摄水坝的路，也交出一张自己的私人站点导航。",
+    "tip": "跳到「猫からダムへ」，沿 d@m encyclopedia 找到下一位爱好者的旅行笔记。",
+    "category": "独立互联网",
+    "lang": "日语",
+    "type": "阅读",
+    "tags": [
+      "个人主页",
+      "水坝",
+      "访谈"
+    ],
+    "author": "日本ダム協会",
+    "access": "访谈公开免登录，外链条件不一",
+    "limit": "已读访谈并跟进多条推荐链接，部分旧站在工具中不可达。",
+    "region": "日本",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:29",
+    "id": "a5c8dc654578b848",
+    "domain": "dambinran.damnet.or.jp",
+    "canonical": "https://dambinran.damnet.or.jp/columns/298497/",
+    "paths": [
+      "languages:29"
+    ],
+    "pick": "意外发现",
+    "route": "一滴水的旅程",
+    "related": [
+      "eada32bda5bb1077",
+      "768983e2a281d963"
+    ],
+    "connections": [
+      {
+        "kind": "原站链接",
+        "note": "日本水坝协会的文章在中部地区推荐中列出了 d@m encyclopedia，指向 Dampedia。",
+        "proof": "https://dambinran.damnet.or.jp/columns/298497/",
+        "verified": "2026-12-26",
+        "id": "eada32bda5bb1077"
+      },
+      {
+        "id": "768983e2a281d963",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      }
+    ]
+  },
+  {
+    "name": "The Ramen Rater",
+    "url": "https://www.theramenrater.com/",
+    "source": "https://ooh.directory/blogs/recreation/food-and-drink/",
+    "trail": "ooh.directory → recreation/food-and-drink",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://www.theramenrater.com/",
+    "evidence": "站方自述从 2002 年开始已评五千余款。#5734 是站方归入 Thailand 的 MAMA Oriental Kitchen Carbonara 多国出口版，条目关联品牌和国家。",
+    "selected": true,
+    "reason": "单一日用品跨越二十多年的样本，比单次口味排行更适合研究地域差异。",
+    "zh": "泡面编年史",
+    "summary": "一碗泡面一个编号，按站方的国家分类与厂牌追踪速食面的地方变体。",
+    "tip": "搜 5734，从 MAMA Carbonara 点进品牌标签，看看还有哪些跨界口味。",
+    "category": "饮食",
+    "type": "档案",
+    "tags": [
+      "饮食史",
+      "长期工程",
+      "包装"
+    ],
+    "author": "Hans Lienesch",
+    "limit": "已读目录，数量为站方陈述，未逐条核对或品尝。",
+    "lang": "英语",
+    "access": "所读页面公开免登录，其他费用未知",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "directories:43",
+    "id": "c51f473da3be18b4",
+    "domain": "www.theramenrater.com",
+    "canonical": "https://www.theramenrater.com/",
+    "paths": [
+      "directories:43"
+    ],
+    "pick": "意外发现",
+    "route": "日常事物考古",
+    "related": [
+      "f48a77c635bc611e",
+      "fe2aa7d310b2d580"
+    ],
+    "connections": [
+      {
+        "id": "f48a77c635bc611e",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "fe2aa7d310b2d580",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "These Maps Reveal the Hidden Structures of 'Choose Your Own Adventure' Books",
+    "url": "https://www.atlasobscura.com/articles/cyoa-choose-your-own-adventure-maps",
+    "source": "https://flowingdata.com/2017/06/15/mappings-for-choose-your-own-adventure-books/",
+    "trail": "文字游戏博物馆 → FlowingData 图片出处 → 冒险书结构专题",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://www.atlasobscura.com/articles/cyoa-choose-your-own-adventure-maps",
+    "evidence": "文章比较 Journey Under the Sea 的 42 个结局、Island of Time 的六页短路线，以及 Inside UFO 54-40 没有选项指向的隐藏结局。",
+    "selected": true,
+    "reason": "其中一个结局只有脱离规定路线、自己翻书才会撞见。这也为寻宝网站保留随机入口提供了理由。",
+    "zh": "哪一页没有路通往它",
+    "summary": "把分支冒险书画成地图，可以看出哪本书结局多，哪本书让人走很久才第一次选择。",
+    "tip": "先猜有没有无法按规则到达的结局，再在页面搜索 Inside UFO 54-40。",
+    "category": "独立游戏",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "信息可视化",
+      "隐藏路线",
+      "互动叙事"
+    ],
+    "author": "Atlas Obscura",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已读专题，未复算各书分支数量或检查全部配图。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:44",
+    "id": "2bc5af3ab1b8e004",
+    "domain": "www.atlasobscura.com",
+    "canonical": "https://www.atlasobscura.com/articles/cyoa-choose-your-own-adventure-maps",
+    "paths": [
+      "indie:44"
+    ],
+    "pick": "意外发现",
+    "route": "在故事里岔路",
+    "related": [
+      "de6393e17969ebd1",
+      "63de23c54e238e93"
+    ],
+    "connections": [
+      {
+        "id": "de6393e17969ebd1",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "63de23c54e238e93",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "FACES — お散歩 Photo Album",
+    "url": "https://osampo2001.sakura.ne.jp/faces/faces.html",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://osampo2001.sakura.ne.jp/faces/faces.html",
+    "source": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+    "strategy": "链接",
+    "check": "已读",
+    "selected": true,
+    "trail": "铁盖殿堂 → 顶部导航 FACES → 壁に顔あり１",
+    "topic": "日常物体的视觉错觉",
+    "lang": "日语",
+    "evidence": "作者建议先把两个大小相近的形状当成眼睛。墙面第一辑附有 2001 年姬路市的拍摄记录，给墙上的表情配了忘记买味醂的独白。",
+    "reason": "同一个人拍井盖时辨认市政标记，抬头拍墙时却替建筑编台词。下次散步只要带上找两只眼睛这个任务，就能自己续拍一辑。",
+    "sources": [
+      "https://osampo2001.sakura.ne.jp/futa/futa.html"
+    ],
+    "edition": 3,
+    "zh": "墙上那张脸在想什么",
+    "category": "城市观察",
+    "type": "档案",
+    "tags": [
+      "摄影",
+      "视觉错觉",
+      "街道"
+    ],
+    "author": "お散歩 Photo Album",
+    "summary": "从墙面、仓库到路面，一位街拍者专门收集没有生命却长着人脸的东西。",
+    "tip": "点「壁に顔あり１」，先遮住照片下面的文字替它配一句台词，再看哪张脸忘了买味醂。",
+    "access": "目录和第一辑图文可直接阅读，未要求付费或登录。",
+    "limit": "已读专题与第一辑图注，未逐张核对原图。",
+    "record": "trail_languages:1",
+    "id": "caf964f47784455f",
+    "domain": "osampo2001.sakura.ne.jp",
+    "canonical": "https://osampo2001.sakura.ne.jp/faces/faces.html",
+    "paths": [
+      "trail_languages:1"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "5fb86318010bcbb4",
+      "1108d41339b8cbf4"
+    ],
+    "connections": [
+      {
+        "kind": "来源回溯",
+        "note": "井盖相册顶部的 FACES 通往站长收集的街头人脸。",
+        "proof": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+        "verified": "2026-12-26",
+        "id": "1108d41339b8cbf4"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "墙上的人脸需要独白，厨房里的展品需要展签。你会怎么写？",
+        "id": "dfc151ebb61a2f74"
+      },
+      {
+        "id": "5fb86318010bcbb4",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "OpenFlexure Microscope",
+    "url": "https://openflexure.org/",
+    "source": "https://news.ycombinator.com/item?id=42115243",
+    "trail": "HN 讨论装配门槛 → OpenFlexure 项目说明",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://openflexure.org/",
+    "evidence": "原页包含 3D 打印部件、软件控制、模块扩展三类说明，图库列有蜘蛛胸部和蚯蚓刚毛。",
+    "selected": true,
+    "reason": "同一页既能查看成像对象，也能追到机械和软件模块，适合寻找开源仪器设计思路。",
+    "zh": "能打印的数字显微镜",
+    "summary": "开源显微镜项目把可打印的机械部件和电动位移控制放在一起。",
+    "tip": "先翻到 Microscope Gallery 找到蚯蚓刚毛，再回到上方看控制模块的介绍。",
+    "category": "机械",
+    "type": "阅读",
+    "tags": [
+      "开源",
+      "显微镜",
+      "3D打印",
+      "工程"
+    ],
+    "author": "The OpenFlexure Project",
+    "access": "项目介绍公开，制作或购买实物另有成本，注册要求未知",
+    "limit": "已读项目与图库说明，未复现设备或核验定位性能。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:7",
+    "id": "6b9c29bdcecf76b9",
+    "domain": "openflexure.org",
+    "canonical": "https://openflexure.org/",
+    "paths": [
+      "science:7"
+    ],
+    "route": "看见更小的世界",
+    "related": [
+      "fc82a313da7b0f50",
+      "12db21c3b4403df9"
+    ],
+    "connections": [
+      {
+        "id": "fc82a313da7b0f50",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "12db21c3b4403df9",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Gaël Caudoux Imaginarium",
+    "url": "https://www.gael-caudoux.fr/",
+    "source": "monde imaginaire cartes pays fictif imaginaires géofiction passion site perso français cartes pays imaginaire géofiction atlas en ligne",
+    "trail": "法语寻找个人虚构地图 → 画家本人作品集 → 制作过程",
+    "strategy": "作者",
+    "check": "已读",
+    "final": "https://www.gael-caudoux.fr/",
+    "evidence": "作者设定 Oesfrade 有 65 个帝国，还构想文字、语言和生物，以钢笔和档案级墨水在最大 100 × 76 厘米的纸上作图。",
+    "selected": true,
+    "reason": "从一张纸的物理尺寸反推如何容纳 65 个帝国，手绘尺度和世界设定之间的矛盾很有意思。",
+    "zh": "手绘一颗行星",
+    "summary": "法国创作者从童年构思的虚构星球出发，用钢笔绘制不同帝国的地图。",
+    "tip": "从首页 OESFRADE 的设定读起，再到 Portfolio 找 ANRATHE 的制作记录。",
+    "category": "虚拟世界",
+    "lang": "法语",
+    "type": "阅读",
+    "tags": [
+      "虚构地理",
+      "手绘",
+      "个人工程"
+    ],
+    "author": "Gaël Caudoux",
+    "access": "作品介绍免费且无需注册，另有印刷品商店",
+    "limit": "已读创作自述并进入作品集，未逐图核查或购买印刷品。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:38",
+    "id": "736d7c490440dd45",
+    "domain": "www.gael-caudoux.fr",
+    "canonical": "https://www.gael-caudoux.fr/",
+    "paths": [
+      "indie:38"
+    ],
+    "route": "地图之外",
+    "related": [
+      "06b50ba2ae8c2dc6",
+      "bfbf8c9507672f11"
+    ],
+    "connections": [
+      {
+        "id": "06b50ba2ae8c2dc6",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "bfbf8c9507672f11",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "15 Minutes",
+    "url": "https://timmy-beckmann.itch.io/15-minutes",
+    "source": "https://www.freegameplanet.com/15-minutes-browser-game/",
+    "trail": "Free Game Planet → 15 Minutes – Browser Game → 15 Minutes",
+    "lang": "英语",
+    "strategy": "链接",
+    "discovered": "2026-12-26",
+    "check": "已读",
+    "evidence": "作者页列出 HTML5、鼠标操作、Run game 和选择会影响结果的说明。月球将在十五分钟后撞向地球，主角还在学校。",
+    "reason": "把世界末日缩到一个课间那么长。时间不够完成所有心愿时，先做什么本身就是故事。",
+    "edition": 2,
+    "verified": "2026-12-26",
+    "final": "https://timmy-beckmann.itch.io/15-minutes",
+    "selected": true,
+    "zh": "月球撞来前的十五分钟",
+    "category": "独立游戏",
+    "type": "游戏",
+    "tags": [
+      "末日",
+      "选择",
+      "互动小说"
+    ],
+    "author": "Timmy Beckmann",
+    "summary": "还剩十五分钟，月球就要撞上地球。你被困在学校里，手上还有一张没做完的心愿单。",
+    "tip": "在作者页找 Run game。先想好最想完成的一件事，再决定愿不愿意被途中遇到的人打断。",
+    "access": "作品说明页可免登录阅读，实际运行条件与费用未核实。",
+    "limit": "仅核对作者说明和游戏入口，未启动游戏，未验证计时规则和结局。",
+    "record": "round2:18",
+    "id": "20474aca613a38b3",
+    "domain": "timmy-beckmann.itch.io",
+    "canonical": "https://timmy-beckmann.itch.io/15-minutes",
+    "paths": [
+      "round2:18"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "c423e531b2e0e224",
+      "7d73e016a762c796"
+    ],
+    "connections": [
+      {
+        "id": "c423e531b2e0e224",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "7d73e016a762c796",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "「自宅博物館」で自宅を巡る 順路の表示があればどこでも博物館！",
+    "url": "https://dailyportalz.jp/kiji/home-museum-route-signs",
+    "source": "https://dailyportalz.jp/kiji/every-second-advent-calendar",
+    "trail": "デイリーポータルZ → 秒単位のアドベントカレンダーを開けたい → 「自宅博物館」で自宅を巡る 順路の表示があればどこでも博物館！",
+    "lang": "日语",
+    "strategy": "作者",
+    "discovered": "2026-12-26",
+    "check": "已读",
+    "evidence": "作者把取得物品的年份与地点写成出土记录，给洗洁精贴上禁止触摸的提示，还记录了烤焦红薯后留下气味的微波炉。",
+    "reason": "同一瓶洗洁精，贴上“请勿触摸”就成了展品。最值得借用的是导览顺序，它让一间小屋也能讲一段生活史。",
+    "edition": 2,
+    "verified": "2026-12-26",
+    "final": "https://dailyportalz.jp/kiji/home-museum-route-signs",
+    "selected": true,
+    "zh": "沿着箭头参观我家",
+    "category": "日常历史",
+    "type": "阅读",
+    "tags": [
+      "DIY",
+      "博物馆",
+      "日常设计"
+    ],
+    "author": "んちゅたぐい",
+    "summary": "给厨房用品配上出土地点和年份，再贴满弯弯绕绕的参观箭头。普通公寓就有了自己的常设展。",
+    "tip": "先找厨房里的展签。给自己手边最旧的一件东西写一行说明，试试只写时间、地点和一次意外。",
+    "access": "本次可直接阅读所核页面，未要求付费或登录。",
+    "limit": "已读第一页的动线与展签设计，未实地布展。",
+    "record": "round2:17",
+    "id": "dfc151ebb61a2f74",
+    "domain": "dailyportalz.jp",
+    "canonical": "https://dailyportalz.jp/kiji/home-museum-route-signs",
+    "paths": [
+      "round2:17"
+    ],
+    "route": "日常事物考古",
+    "related": [
+      "24cfdb09a59806a9",
+      "f48a77c635bc611e"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "墙上的人脸需要独白，厨房里的展品需要展签。你会怎么写？",
+        "id": "caf964f47784455f"
+      },
+      {
+        "id": "24cfdb09a59806a9",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "f48a77c635bc611e",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "HTML Color Codes",
+    "url": "https://archive.rhizome.org/exhibition/html_color_codes",
+    "source": "https://archive.rhizome.org/",
+    "trail": "Rhizome 展览年表 → 2009 数字颜色展 → Chris Ashley",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://archive.rhizome.org/exhibition/html_color_codes/",
+    "evidence": "打开 ashley.html 读到艺术家从 2000 年起用 HTML 表格逐格填入颜色，展出的是 2009 年 4 月系列。",
+    "selected": true,
+    "reason": "一幅画为什么不能像图片那样另存？从表格单元格的构造就能找到答案。",
+    "zh": "用网页表格画画",
+    "summary": "2009 年的线上展览邀请十二位创作者展示数字颜色，包括完全由网页表格构成的画。",
+    "tip": "点 Chris Ashley，读完创作方法后试着用几行几列重画身边一件物体。",
+    "category": "网络艺术",
+    "lang": "英语",
+    "type": "档案",
+    "tags": [
+      "色彩",
+      "网页设计",
+      "创作练习"
+    ],
+    "author": "Carolyn Kane / Rhizome",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已从展览目录进入艺术家说明，未验证外部 Launch Project。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:16",
+    "id": "479bc75b7c2ab919",
+    "domain": "archive.rhizome.org",
+    "canonical": "https://archive.rhizome.org/exhibition/html_color_codes/",
+    "paths": [
+      "indie:16"
+    ],
+    "route": "像素的另一生",
+    "related": [
+      "3a1c13c2ff59e9f0",
+      "7dae1afefdf7c0e3"
+    ],
+    "connections": [
+      {
+        "kind": "同一档案",
+        "note": "Rhizome 的档案目录列出 2009 年的 HTML Color Codes 和 2006 年的 Gif Show。",
+        "proof": "https://archive.rhizome.org/",
+        "verified": "2026-12-26",
+        "id": "dd8f2a88d05c3b55"
+      },
+      {
+        "id": "3a1c13c2ff59e9f0",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "7dae1afefdf7c0e3",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "the urban prehistorian",
+    "url": "https://theurbanprehistorian.wordpress.com/",
+    "source": "https://ooh.directory/blogs/society/psychogeography/",
+    "trail": "ooh.directory → society/psychogeography",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://theurbanprehistorian.wordpress.com/",
+    "evidence": "Barn Storm 讲作者去 Fife 前寻找巨石，发现 Bogleys Stone 的规划效果图里把立石嵌在铺装中。",
+    "selected": true,
+    "reason": "一张城市开发效果图也可以成为考古线索，能启发你对比身边遗物的规划图和现状。",
+    "zh": "城市里的史前巨石",
+    "summary": "在住宅区和街道里追踪史前遗迹今天的处境。",
+    "tip": "搜站内 Barn Storm，先看立石的规划图，再读作者的现场调查。",
+    "category": "城市观察",
+    "type": "阅读",
+    "tags": [
+      "考古",
+      "步行",
+      "城市史"
+    ],
+    "author": "The Urban Prehistorian",
+    "limit": "已读文章，未现场核实。",
+    "lang": "英语",
+    "access": "所读页面公开免登录，其他费用未知",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "directories:16",
+    "id": "5fb86318010bcbb4",
+    "domain": "theurbanprehistorian.wordpress.com",
+    "canonical": "https://theurbanprehistorian.wordpress.com/",
+    "paths": [
+      "directories:16"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "af53393880b28ae1",
+      "caf964f47784455f"
+    ],
+    "connections": [
+      {
+        "id": "af53393880b28ae1",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      },
+      {
+        "id": "caf964f47784455f",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "Spectrum Analyzer",
+    "url": "https://academo.org/demos/spectrum-analyzer/",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://academo.org/demos/spectrum-analyzer/",
+    "source": "https://academo.org/demos/virtual-oscilloscope/",
+    "strategy": "链接",
+    "check": "已读",
+    "selected": true,
+    "trail": "Academo 虚拟示波器 → 文首的 online spectrum analyser → 频谱分析器",
+    "topic": "听觉与物理可视化",
+    "lang": "英语",
+    "evidence": "项目说明列出鸟鸣、口哨和 56k 拨号调制解调器等预置录音。图中橙黄色代表较强的频率成分，可切换线性与对数频率刻度。",
+    "reason": "示波器看声音怎样随时间起伏，这里能接着看某个瞬间有哪些频率同时出现。用口哨和老拨号声对比，差别比术语更容易记住。",
+    "sources": [
+      "https://academo.org/demos/virtual-oscilloscope/"
+    ],
+    "edition": 3,
+    "zh": "把声音画成热图",
+    "category": "物理",
+    "type": "交互",
+    "tags": [
+      "声音",
+      "频谱",
+      "傅里叶",
+      "可视化"
+    ],
+    "author": "Academo",
+    "summary": "把口哨、鸟鸣和老式拨号声变成滚动的声谱图，颜色越亮，那个频率的声音越强。",
+    "tip": "播放口哨预设，暂停后数亮线，再切到 56k 拨号声，比较亮线的数量和连续性。",
+    "access": "Academo 首页说明免费免注册。项目页提示 Safari 可能无法绘图，建议用 Chrome 或 Firefox。",
+    "limit": "已读预设列表与操作说明，未播放音频、上传文件或验证绘图。",
+    "code": "https://github.com/edwardball/academo.org",
+    "record": "trail_science:1",
+    "id": "772c5d5a984c130d",
+    "domain": "academo.org",
+    "canonical": "https://academo.org/demos/spectrum-analyzer/",
+    "paths": [
+      "trail_science:1"
+    ],
+    "route": "从声音到形状",
+    "related": [
+      "ca089c052ed1c0c2",
+      "23c18fbce1b1bfea"
+    ],
+    "connections": [
+      {
+        "kind": "来源回溯",
+        "note": "虚拟示波器开头的 online spectrum analyser 通往频谱分析器。",
+        "proof": "https://academo.org/demos/virtual-oscilloscope/",
+        "verified": "2026-12-26",
+        "id": "23c18fbce1b1bfea"
+      },
+      {
+        "id": "ca089c052ed1c0c2",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "ダムペディア",
+    "url": "https://dampedia.com/",
+    "source": "https://dambinran.damnet.or.jp/columns/298497/",
+    "trail": "水坝协会访谈 → 中部地区推荐的 d@m encyclopedia → 自驾路线",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://dampedia.com/",
+    "evidence": "在 https://dampedia.com/category/drive-course 读到 2014 年为制作贺年卡而规划的冈山水坝行程，也有 2002 年在奥飞驒意外发现水坝的记录。",
+    "selected": true,
+    "reason": "把旅行中碰到的意外写进工程目录，术语、地理和现场见闻彼此串联。普通人也可以照这种方法长期记录一种偏好。",
+    "zh": "水坝爱好者的公路书",
+    "summary": "日本个人水坝百科把土木术语、地区名录与多年探访笔记放在一起。",
+    "tip": "进「ドライブコース」找到 2014 年 12 月的冈山篇，看看为了拍贺年卡能绕多远。",
+    "category": "个人工程",
+    "lang": "日语",
+    "type": "阅读",
+    "tags": [
+      "水坝",
+      "公路旅行",
+      "个人主页"
+    ],
+    "author": "神馬シン",
+    "access": "路线索引与简介公开免登录，其他费用未知",
+    "limit": "已读路线索引与作者信息，历史路线仅供阅读，未核实现时路况。",
+    "region": "日本",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:33",
+    "id": "eada32bda5bb1077",
+    "domain": "dampedia.com",
+    "canonical": "https://dampedia.com/",
+    "paths": [
+      "languages:33"
+    ],
+    "route": "一滴水的旅程",
+    "related": [
+      "407c56295a8f103c",
+      "a5c8dc654578b848"
+    ],
+    "connections": [
+      {
+        "kind": "来源回溯",
+        "note": "日本水坝协会的文章在中部地区推荐中列出了 d@m encyclopedia，指向 Dampedia。",
+        "proof": "https://dambinran.damnet.or.jp/columns/298497/",
+        "verified": "2026-12-26",
+        "id": "a5c8dc654578b848"
+      },
+      {
+        "id": "407c56295a8f103c",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      }
+    ]
+  },
+  {
+    "name": "Mechanical Watch",
+    "url": "https://ciechanow.ski/mechanical-watch/",
+    "source": "https://ciechanow.ski/archives/",
+    "trail": "Ciechanowski 个人档案 → 2022 年机械表篇",
+    "strategy": "作者",
+    "check": "已读",
+    "final": "https://ciechanow.ski/mechanical-watch/",
+    "evidence": "文首交代可旋转机芯并用滑杆查看内部，零件与名称按颜色对应。",
+    "selected": true,
+    "reason": "同一套颜色从完整机芯延续到零件说明，阅读时能跟踪力从哪里传到哪里。",
+    "zh": "拆开一枚机械表",
+    "summary": "借一枚可分层查看的机芯，解释没有电池的表怎样走时。",
+    "tip": "先旋转机芯并拖动滑杆，再追踪一枚着色零件在下文中承担的任务。",
+    "category": "机械",
+    "type": "交互",
+    "tags": [
+      "机械表",
+      "齿轮",
+      "工程"
+    ],
+    "author": "Bartosz Ciechanowski",
+    "access": "正文可直接阅读，其他费用与注册要求未知",
+    "limit": "已读机芯拆解说明，未实测三维渲染。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:2",
+    "id": "fc82a313da7b0f50",
+    "domain": "ciechanow.ski",
+    "canonical": "https://ciechanow.ski/mechanical-watch/",
+    "paths": [
+      "science:2"
+    ],
+    "route": "看见更小的世界",
+    "related": [
+      "ea73d3dcc5a2fa78",
+      "6b9c29bdcecf76b9"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "Bartosz Ciechanowski 的作品年表中有 Mechanical Watch 与 Naval Architecture。",
+        "proof": "https://ciechanow.ski/archives/",
+        "verified": "2026-12-26",
+        "id": "407c56295a8f103c"
+      },
+      {
+        "id": "ea73d3dcc5a2fa78",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "6b9c29bdcecf76b9",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Layoutit Terra",
+    "url": "https://terra.layoutit.com/",
+    "source": "https://news.ycombinator.com/item?id=45811093",
+    "trail": "Show HN 纯 CSS 地形 → 编辑器",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://terra.layoutit.com/",
+    "evidence": "界面有升高、降低、三种生态外观，以及 minimap、heightmap、matrix 和多种导出入口。",
+    "selected": true,
+    "reason": "同一片虚构地形能切换成高度图和矩阵，给从数据生成视觉作品提供直接灵感。",
+    "zh": "一座用 CSS 堆出的岛",
+    "summary": "从陆地比例到地块高度，逐步调整一个方块世界。",
+    "tip": "先缩小陆地占比，抬高岛中央几格，再轮流切换 heightmap 和 matrix。",
+    "category": "地图",
+    "type": "工具",
+    "tags": [
+      "地形",
+      "生成艺术",
+      "地图"
+    ],
+    "author": "Layoutit",
+    "access": "界面可直接访问，收费及注册条件未知",
+    "limit": "已读编辑器控件，未实测渲染与导出。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:11",
+    "id": "06b50ba2ae8c2dc6",
+    "domain": "terra.layoutit.com",
+    "canonical": "https://terra.layoutit.com/",
+    "paths": [
+      "science:11"
+    ],
+    "route": "地图之外",
+    "related": [
+      "ba8879c4e8a2b702",
+      "736d7c490440dd45"
+    ],
+    "connections": [
+      {
+        "id": "ba8879c4e8a2b702",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "736d7c490440dd45",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "Hegirascope 2",
+    "url": "https://smoulthrop.com/lit/hgs",
+    "source": "https://smoulthrop.com/lit.htm",
+    "trail": "ELMCIP 早期超文本记录 → 按作者找作品年表 → 1997 年第二版 → 索引",
+    "strategy": "作者",
+    "check": "已读",
+    "final": "https://smoulthrop.com/lit/hgs/",
+    "evidence": "作者说明约 175 页由 700 多条链接串起，多数页面会在 30 秒后跳转。实际进入 Introduction 的 Index，点 Impossible Music 到 HGS071.html，A Box of Wet Cats 到 HGS085.html。",
+    "selected": true,
+    "reason": "即使不选，时间也会替你翻页。作者在修订版里多给读者 12 秒，连阅读速度都能成为叙事参数。",
+    "zh": "会自己翻页的小说",
+    "summary": "一部 1997 年修订的超文本小说，用定时跳转和主动选路争夺下一页的决定权。",
+    "tip": "从 Introduction 进入 Index，选 Impossible Music，读一位不擅长乐器的人如何在梦里即兴演奏。",
+    "category": "互动叙事",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "时间机制",
+      "网页文学",
+      "数字考古"
+    ],
+    "author": "Stuart Moulthrop",
+    "access": "已读部分免费且无需注册",
+    "limit": "验证了首段及两条索引路径；30 秒跳转来自作者说明，未实测计时。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:34",
+    "id": "c423e531b2e0e224",
+    "domain": "smoulthrop.com",
+    "canonical": "https://smoulthrop.com/lit/hgs/",
+    "paths": [
+      "indie:34"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "d7e4fa66b08408ba",
+      "20474aca613a38b3"
+    ],
+    "connections": [
+      {
+        "id": "d7e4fa66b08408ba",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "20474aca613a38b3",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "小學堂字形演變",
+    "url": "https://xiaoxue.iis.sinica.edu.tw/yanbian/",
+    "source": "中文 古籍 字形 漢字 古文字 字源 字形演變 資料庫 小學堂 金文",
+    "trail": "繁体中文搜汉字演变 → 字形数据库 → 项目简介",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://xiaoxue.iis.sinica.edu.tw/yanbian/",
+    "evidence": "主页列出 13,779 个字头、44,282 个字形。https://xiaoxue.iis.sinica.edu.tw/yanbian/About/About 说明可从字头跳到相关形、音、义数据库，并列多种异形。",
+    "selected": true,
+    "reason": "同一书体可以保留不止一个字形。对照出处表，能发现日常汉字的历史往往有分支，适合做字形研究或视觉创作的起点。",
+    "zh": "汉字的前世今生",
+    "summary": "从一个字头追踪古今写法，还能按部件、读音或部首寻找不认识的字。",
+    "tip": "先用「馬」试一次简易查询，再找甲骨文和简帛文字的出处说明。",
+    "category": "古文字",
+    "lang": "中文",
+    "type": "工具",
+    "tags": [
+      "汉字",
+      "古籍",
+      "字形"
+    ],
+    "author": "中央研究院历史语言研究所、资讯科学研究所",
+    "access": "说明及查询入口免登录，查询结果费用未知",
+    "limit": "已读项目简介与查询界面，未提交字形检索，数量取自页面。",
+    "region": "台湾",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:38",
+    "id": "24cfdb09a59806a9",
+    "domain": "xiaoxue.iis.sinica.edu.tw",
+    "canonical": "https://xiaoxue.iis.sinica.edu.tw/yanbian/",
+    "paths": [
+      "languages:38"
+    ],
+    "route": "日常事物考古",
+    "related": [
+      "047cb6145a22bf2c",
+      "dfc151ebb61a2f74"
+    ],
+    "connections": [
+      {
+        "id": "047cb6145a22bf2c",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "dfc151ebb61a2f74",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "Display Case",
+    "url": "https://taper.badquar.to/7/display_case.html",
+    "source": "https://v21.io/",
+    "trail": "Downpour → 作者主页的 webpages → Display Case → Taper 第七期",
+    "strategy": "作者",
+    "check": "实测",
+    "evidence": "浏览器里看到不同大小的矩形格，各有字形和数字。两次画面出现不同字形与格局，第三次没有再点击，陈列仍在变化。",
+    "reason": "把字从句子里拿出来，给每个字一格展柜和一个编号。熟悉的字与陌生符号挨在一起时，很容易先看轮廓，再读字义。",
+    "final": "https://taper.badquar.to/7/display_case.html",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "edition": 3,
+    "selected": true,
+    "lang": "英语",
+    "zh": "会换展的字符柜",
+    "category": "网络艺术",
+    "type": "交互",
+    "tags": [
+      "生成艺术",
+      "字形",
+      "计算诗"
+    ],
+    "author": "V Buckenham",
+    "summary": "一个不断重新布展的字符标本柜。每个格子里只放一个字形和一串数字。",
+    "tip": "盯住左上角的一小格，看换展时先变的是格子大小、字形，还是两者一起。",
+    "limit": "在桌面浏览器看到多次换展，未确认点击是否会触发变化或不同字体下的呈现。",
+    "access": "网页直接打开，所测部分无需登录或付费。",
+    "record": "trail_art:2",
+    "id": "3a1c13c2ff59e9f0",
+    "domain": "taper.badquar.to",
+    "canonical": "https://taper.badquar.to/7/display_case.html",
+    "paths": [
+      "trail_art:2"
+    ],
+    "route": "像素的另一生",
+    "related": [
+      "e545c99e86525ebf",
+      "479bc75b7c2ab919"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "V Buckenham 既制作了照片故事工具，也在网页作品栏列出了 Display Case。",
+        "proof": "https://v21.io/",
+        "verified": "2026-12-26",
+        "id": "d2b25d1d10aea289"
+      },
+      {
+        "kind": "同一作者",
+        "note": "同一份网页作品目录里，有字符陈列柜，也有 Soft Landscapes。",
+        "proof": "https://v21.io/",
+        "verified": "2026-12-26",
+        "id": "ba8879c4e8a2b702"
+      },
+      {
+        "kind": "同刊作品",
+        "note": "Taper 第七期 Wonders 收录了两件作品，一件陈列字符，一件搬运单词。",
+        "proof": "https://taper.badquar.to/7/index.html",
+        "verified": "2026-12-26",
+        "id": "d7e4fa66b08408ba"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "把图案放进一格格的展柜，试着像辨认字符一样辨认雪晶。",
+        "id": "ea73d3dcc5a2fa78"
+      },
+      {
+        "id": "e545c99e86525ebf",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "479bc75b7c2ab919",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "臺北市百年歷史地圖",
+    "url": "https://gissrv4.sinica.edu.tw/gis/taipei.html",
+    "source": "台灣 老地圖 百年歷史地圖 日治時期 疊圖 台北 系統",
+    "trail": "繁体中文搜老地图叠图 → 台北专题平台 → 图层提示",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://gissrv4.sinica.edu.tw/gis/taipei.html",
+    "evidence": "专题页面列出历史地名、地址及坐标等入口。使用说明写明底图固定，须先添第二层再添第三层，透明度只影响最后一层。",
+    "selected": true,
+    "reason": "把古地图与街道叠在一起，能用一个熟悉的路口观察城市变迁。图层先后顺序会影响手上正在比较的内容。",
+    "zh": "台北百年叠图",
+    "summary": "用不同时期的地图比对台北城市肌理，寻找道路和河道改动的痕迹。",
+    "tip": "选一个河湾作参照，添加一层旧地图再调透明度，看看原有河岸如今落在哪里。",
+    "category": "历史地图",
+    "lang": "中文",
+    "type": "交互",
+    "tags": [
+      "地图",
+      "城市",
+      "历史地理"
+    ],
+    "author": "中央研究院人社中心地理资讯科学研究专题中心",
+    "access": "页面公开免登录，底图服务与其他费用未知",
+    "limit": "已读图层提示和查询入口，未验证底图加载、对齐或透明度操作。",
+    "region": "台湾",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:39",
+    "id": "af53393880b28ae1",
+    "domain": "gissrv4.sinica.edu.tw",
+    "canonical": "https://gissrv4.sinica.edu.tw/gis/taipei.html",
+    "paths": [
+      "languages:39"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "f3d7b2eff8cfd5da",
+      "5fb86318010bcbb4"
+    ],
+    "connections": [
+      {
+        "id": "f3d7b2eff8cfd5da",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      },
+      {
+        "id": "5fb86318010bcbb4",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "Sekka Zusetsu: A Book of Snowflakes (1832)",
+    "url": "https://publicdomainreview.org/collection/japanese-snowflake-book",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://publicdomainreview.org/collection/japanese-snowflake-book",
+    "source": "https://publicdomainreview.org/rss.xml",
+    "strategy": "链接",
+    "check": "已读",
+    "selected": true,
+    "trail": "The Public Domain Review → Sekka Zusetsu: A Book of Snowflakes (1832)",
+    "topic": "罕见图像与公共领域档案",
+    "lang": "英语",
+    "evidence": "文章区分土井利位亲自记录的 86 例和转引自 Martinet 的 12 例，并说明预冷黑布、镊子、漆盘与显微镜的用途。",
+    "reason": "这些规整图形很像纹样样本。知道作者得在雪花融化前完成观察，再看每道分枝，就能体会一幅图里有多少时间。",
+    "sources": [
+      "https://publicdomainreview.org/rss.xml"
+    ],
+    "edition": 2,
+    "zh": "雪花融化以前",
+    "category": "自然",
+    "type": "档案",
+    "tags": [
+      "显微镜",
+      "雪花",
+      "木版画"
+    ],
+    "author": "土井利位 · The Public Domain Review",
+    "summary": "一块在户外预冷的黑布，一把镊子，一台显微镜。1832 年的《雪華図説》把转瞬即逝的雪晶留在木版上。",
+    "tip": "挑两枚轮廓相近的雪花，沿着其中一根枝杈从中心看到末端。再读作者当年如何取样。",
+    "access": "本次可直接阅读所核页面，未要求付费或登录。",
+    "limit": "读过英文馆藏文章，未逐页核对日文原书。",
+    "record": "round2:8",
+    "id": "ea73d3dcc5a2fa78",
+    "domain": "publicdomainreview.org",
+    "canonical": "https://publicdomainreview.org/collection/japanese-snowflake-book",
+    "paths": [
+      "round2:8"
+    ],
+    "route": "看见更小的世界",
+    "related": [
+      "72a575d3821f35f3",
+      "fc82a313da7b0f50"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "把图案放进一格格的展柜，试着像辨认字符一样辨认雪晶。",
+        "id": "3a1c13c2ff59e9f0"
+      },
+      {
+        "id": "72a575d3821f35f3",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "fc82a313da7b0f50",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Soft Landscapes",
+    "url": "https://v21.io/softlandscapes/",
+    "source": "https://v21.io/",
+    "trail": "Downpour → 作者作品页 → Soft Landscapes",
+    "strategy": "作者",
+    "check": "实测",
+    "evidence": "网页工具报告转至 vbuckenham.com。桌面浏览器打开后画面先是黑色，随后出现大面积浅蓝天空和一层层灰紫色山脊。",
+    "reason": "画面足够简单，可以把注意力放在相邻两座山之间那点色差上。很适合借来思考用几层色块就能让一幅景物显出纵深。",
+    "final": "https://vbuckenham.com/softlandscapes/",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "edition": 3,
+    "selected": true,
+    "lang": "英语",
+    "zh": "等山从颜色里浮出来",
+    "category": "艺术",
+    "type": "交互",
+    "tags": [
+      "风景",
+      "生成艺术",
+      "色彩"
+    ],
+    "author": "V Buckenham",
+    "summary": "打开时也许只有一块颜色。等一等，灰紫色的山脊会在浅色的天空下分出远近。",
+    "tip": "从天空往下看，试着数清有几层山。再从最近处向远处看，比较边缘和颜色。",
+    "limit": "实测等待至完整山景显示，所述配色仅为当次观察，未验证生成算法及操作控件。",
+    "access": "网页直接打开，所测部分无需登录或付费。",
+    "record": "trail_art:4",
+    "id": "ba8879c4e8a2b702",
+    "domain": "vbuckenham.com",
+    "canonical": "https://vbuckenham.com/softlandscapes/",
+    "paths": [
+      "trail_art:4"
+    ],
+    "route": "地图之外",
+    "related": [
+      "0f0d6477ded21324",
+      "06b50ba2ae8c2dc6"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "同一份网页作品目录里，有字符陈列柜，也有 Soft Landscapes。",
+        "proof": "https://v21.io/",
+        "verified": "2026-12-26",
+        "id": "3a1c13c2ff59e9f0"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "一条线可以由旋转的圆描出，也可以只靠两种颜色的边界浮现。",
+        "id": "d80d8dd726889520"
+      },
+      {
+        "id": "0f0d6477ded21324",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "06b50ba2ae8c2dc6",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "A snowball’s chance in Hanoi",
+    "url": "https://taper.badquar.to/7/snowballs_chance_in_hanoi.html",
+    "source": "https://taper.badquar.to/7/index.html",
+    "trail": "Display Case → Taper 第七期 Wonders 目录 → 河内塔与雪球诗",
+    "strategy": "链接",
+    "check": "实测",
+    "evidence": "浏览器先呈现关于蓝莓煎饼的三段文字，随后出现三根竖线和长短不同的词。观察期间一个短词从中间移至左列，三列均重新组合。作者名采用作品页署名。",
+    "reason": "把河内塔的圆盘换成单词，词长就决定了堆叠轮廓。一眼可以看出移动的规律，逐列读又能发现另一个节奏。",
+    "final": "https://taper.badquar.to/7/snowballs_chance_in_hanoi.html",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "edition": 3,
+    "selected": true,
+    "lang": "英语",
+    "zh": "把一首诗搬过三座塔",
+    "category": "网络艺术",
+    "type": "阅读",
+    "tags": [
+      "计算诗",
+      "数学",
+      "文字游戏"
+    ],
+    "author": "Nils Fagerburg",
+    "summary": "三座塔上堆着长短不同的单词。每一次搬动都让句子重新排列，像一首自己在玩的纸牌诗。",
+    "tip": "用宽屏打开，等开场过去。挑一个最短的词跟着它走，再从上到下读一次它落脚的那列。",
+    "limit": "实测开场与自动移动，未等到完整循环，也没有验证所有移动是否符合河内塔规则。",
+    "access": "网页直接打开，所测部分无需登录或付费。",
+    "record": "trail_art:3",
+    "id": "d7e4fa66b08408ba",
+    "domain": "taper.badquar.to",
+    "canonical": "https://taper.badquar.to/7/snowballs_chance_in_hanoi.html",
+    "paths": [
+      "trail_art:3"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "42aa0068f5422eec",
+      "c423e531b2e0e224"
+    ],
+    "connections": [
+      {
+        "kind": "同刊作品",
+        "note": "Taper 第七期 Wonders 收录了两件作品，一件陈列字符，一件搬运单词。",
+        "proof": "https://taper.badquar.to/7/index.html",
+        "verified": "2026-12-26",
+        "id": "3a1c13c2ff59e9f0"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "让规则决定形状。单词的长度堆出一座塔，函数的曲线铺成一条雪道。",
+        "id": "baeb61f970cbf024"
+      },
+      {
+        "id": "42aa0068f5422eec",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "c423e531b2e0e224",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Les Gardenotes",
+    "url": "https://lesgardenotes.org/",
+    "source": "jeu en ligne transcription archives manuscrits participatif paléographie bénévoles écriture France test",
+    "trail": "法语搜志愿古文字转录 → 魁北克民间协作项目 → 笔迹比较目录",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://lesgardenotes.org/",
+    "evidence": "网站说明将转录行与原稿像素位置对应。在 https://lesgardenotes.org/comparaison-de-mains-decriture/ 可见两位 Adhémar 的姓名与不同时段。",
+    "selected": true,
+    "reason": "以具体书写者为单位整理手迹，把档案识字变成能分工的协作任务，适合琢磨个人档案如何做精细标注。",
+    "zh": "公证人的笔迹",
+    "summary": "魁北克古文书爱好者共同辨认旧契据，把公证人的手写习惯整理成比较材料。",
+    "tip": "打开 Comparaison de mains d’écriture，找 Antoine 和 Jean-Baptiste 两个 Adhémar 姓名入口。",
+    "category": "历史文献",
+    "lang": "法语",
+    "type": "社区",
+    "tags": [
+      "古文字",
+      "协作",
+      "手稿"
+    ],
+    "author": "Les Gardenotes",
+    "access": "目录公开，会员区有登录入口；参与费用未知",
+    "limit": "已读项目方法和笔迹索引，未下载材料或加入协作。",
+    "region": "加拿大",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:17",
+    "id": "047cb6145a22bf2c",
+    "domain": "lesgardenotes.org",
+    "canonical": "https://lesgardenotes.org/",
+    "paths": [
+      "languages:17"
+    ],
+    "route": "日常事物考古",
+    "related": [
+      "56357ecff815c7e6",
+      "24cfdb09a59806a9"
+    ],
+    "connections": [
+      {
+        "id": "56357ecff815c7e6",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "24cfdb09a59806a9",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "primitive-playground",
+    "url": "https://primitive-playground.taiseiue.jp/",
+    "source": "https://news.ycombinator.com/item?id=47232339",
+    "trail": "Show HN 几何重绘 → 作者 GitHub → 浏览器演示",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://primitive-playground.taiseiue.jp/",
+    "evidence": "演示页无可读正文。MIT 许可的项目说明写明默认 100 个形状、每 10 个更新一次预览，采用迭代误差最小化。",
+    "selected": true,
+    "reason": "把绘制过程拆成一次只添加一个形状，便于看出一幅图最早靠什么变得可辨认。",
+    "zh": "逐块拼回一张图",
+    "summary": "让几何图形一层层逼近原图，观察一张照片怎样变成一幅抽象画。",
+    "tip": "选一张自有且不含隐私的风景图，比较 20 和 100 个形状时的轮廓。",
+    "category": "艺术",
+    "type": "工具",
+    "tags": [
+      "几何",
+      "生成艺术",
+      "开源"
+    ],
+    "author": "taiseiue",
+    "access": "演示入口可达，收费与注册条件未知",
+    "limit": "已读仓库算法与参数说明，未导入图片或运行生成。",
+    "lang": "英语",
+    "code": "https://github.com/taiseiue/primitive-playground",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:38",
+    "id": "e545c99e86525ebf",
+    "domain": "primitive-playground.taiseiue.jp",
+    "canonical": "https://primitive-playground.taiseiue.jp/",
+    "paths": [
+      "science:38"
+    ],
+    "route": "像素的另一生",
+    "related": [
+      "6c249683a12205aa",
+      "3a1c13c2ff59e9f0"
+    ],
+    "connections": [
+      {
+        "id": "6c249683a12205aa",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "3a1c13c2ff59e9f0",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "Remonter le temps",
+    "url": "https://remonterletemps.ign.fr/comparer/",
+    "source": "Outils interactifs cartographie remonter le temps anciennes photos aériennes carte IGN interface compare années",
+    "trail": "从卫星图像时间序列联想到法国历史航拍图 → IGN 双屏对照",
+    "strategy": "关联",
+    "check": "已读",
+    "final": "https://remonterletemps.ign.fr/comparer/",
+    "evidence": "工具列有照片和地图底图、并排、放大镜、水平与垂直分隔，帮助注明只在第一张图测量。",
+    "selected": true,
+    "reason": "把两张地图锁定到一个地点，再用放大镜对照，适合追踪一条道路如何穿过原来的田野。",
+    "zh": "法国地图时光机",
+    "summary": "把同一地点的照片或地图并排摆放，追踪城市和乡村的变化。",
+    "tip": "找巴黎郊区一处机场，在 Fond 1 和 Fond 2 选不同时期，再切到 Loupe 查看跑道边界。",
+    "category": "地图",
+    "type": "交互",
+    "tags": [
+      "航拍",
+      "历史",
+      "地图"
+    ],
+    "author": "IGN France",
+    "access": "比较器页面可直接访问，其他费用与注册条件未知",
+    "limit": "已读界面与操作帮助，未完成地图瓦片或年份切换验证。",
+    "lang": "法语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:41",
+    "id": "f3d7b2eff8cfd5da",
+    "domain": "remonterletemps.ign.fr",
+    "canonical": "https://remonterletemps.ign.fr/comparer/",
+    "paths": [
+      "science:41"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "f4e0d6a2a5700cf6",
+      "af53393880b28ae1"
+    ],
+    "connections": [
+      {
+        "id": "f4e0d6a2a5700cf6",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      },
+      {
+        "id": "af53393880b28ae1",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "The Sand Hunter",
+    "url": "https://thesandhunter.com/",
+    "source": "atlas pétrographie collection sables du monde microscope arénophile échantillons photo",
+    "trail": "岩石薄片 → 肉眼忽略的颗粒 → 沙粒显微地图",
+    "strategy": "关联",
+    "check": "已读",
+    "final": "https://thesandhunter.com/",
+    "evidence": "站点自述有 400 多份沙样，按磨圆度举例从 0426 号 Beacons Beach 到 0007 号牙买加样本。首页有商店横幅。",
+    "selected": true,
+    "reason": "同一把尺子把几座海滩拉到眼前，日常的沙子成了可按颗粒形态探索的地理收藏。",
+    "zh": "沙粒猎人的世界地图",
+    "summary": "从世界各地收集沙样，用显微照片记录海滩、火山与礁石的碎片。",
+    "tip": "找出 0426 和 0007 两份样本，对照 Angular 和 Well-rounded，猜猜哪一份棱角更多。",
+    "category": "自然",
+    "type": "档案",
+    "tags": [
+      "沙粒",
+      "地质",
+      "地图",
+      "显微镜"
+    ],
+    "author": "The Sand Hunter",
+    "access": "说明公开可读，另有付费周边，地图注册要求未知",
+    "limit": "已读样本分类。点击样本链接后工具仍显示首页，未能核验地图弹窗。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:22",
+    "id": "99814af8fcf06fba",
+    "domain": "thesandhunter.com",
+    "canonical": "https://thesandhunter.com/",
+    "paths": [
+      "science:22"
+    ],
+    "route": "一滴水的旅程",
+    "related": [
+      "4a336379bf70017c",
+      "407c56295a8f103c"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "沙粒猎人在 More nature sites 介绍了自己的扶桑花观察站，经作者汇总页可找到花朵地图。",
+        "proof": "https://thesandhunter.com/",
+        "verified": "2026-12-26",
+        "id": "6d526c310529b048"
+      },
+      {
+        "id": "4a336379bf70017c",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      },
+      {
+        "id": "407c56295a8f103c",
+        "kind": "主题路线",
+        "note": "一滴水的旅程"
+      }
+    ]
+  },
+  {
+    "name": "Curiosity Telescope Log",
+    "url": "https://curiosity-telescope.vercel.app/",
+    "source": "https://news.ycombinator.com/item?id=47295279",
+    "trail": "Show HN 自制望远镜 → 两位作者的制作日志",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://curiosity-telescope.vercel.app/",
+    "evidence": "开篇有班加罗尔月面观测的目镜记录，设计章节解释调焦器导致的镜间距改动，后文记录 PVC 镜筒与支架。",
+    "selected": true,
+    "reason": "同一篇日志把书中设计、手边零件造成的改动和最后观测连起来，连失败风险也有讨论。",
+    "zh": "两个人造一架望远镜",
+    "summary": "班加罗尔的两位爱好者从网上的月球照片出发，做出 6 英寸牛顿反射望远镜。",
+    "tip": "从开篇的 1 月 30 日观月记录倒着读，找出他们为什么改掉参考书中的一英寸。",
+    "category": "天文",
+    "type": "阅读",
+    "tags": [
+      "DIY",
+      "光学",
+      "望远镜"
+    ],
+    "author": "Madhav 与 Swarup",
+    "access": "日志公开阅读，制作需另购器件，其他要求未知",
+    "limit": "已读制作记录，未播放视频或复现硬件。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:6",
+    "id": "72a575d3821f35f3",
+    "domain": "curiosity-telescope.vercel.app",
+    "canonical": "https://curiosity-telescope.vercel.app/",
+    "paths": [
+      "science:6"
+    ],
+    "route": "看见更小的世界",
+    "related": [
+      "4d1d6b22c76552ba",
+      "ea73d3dcc5a2fa78"
+    ],
+    "connections": [
+      {
+        "id": "4d1d6b22c76552ba",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "ea73d3dcc5a2fa78",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Nordic Larp",
+    "url": "https://www.nordiclarp.org/",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://www.nordiclarp.org/",
+    "source": "https://ooh.directory/blogs/arts/games/",
+    "strategy": "链接",
+    "check": "已读",
+    "selected": true,
+    "trail": "ooh.directory · 游戏 → Nordic Larp",
+    "topic": "游戏作者与长期写作",
+    "lang": "英语",
+    "evidence": "首页刊出如何当好反派的文章。另读 Adrian Hon 关于戏剧本能及 1920 年冬宫重演的讨论，见 https://www.nordiclarp.org/2026/12/23/nikolai-evreinov-and-a-larp-for-oneself/",
+    "reason": "当反派的目标是给别人创造表演机会，输赢就失去了原先的意义。这里能看到真人角色扮演者如何讨论这些设计。",
+    "sources": [
+      "https://ooh.directory/blogs/arts/games/"
+    ],
+    "edition": 2,
+    "zh": "如何扮演一个好反派",
+    "category": "互动叙事",
+    "type": "社区",
+    "tags": [
+      "角色扮演",
+      "剧场",
+      "游戏设计"
+    ],
+    "author": "Nordic Larp",
+    "summary": "从冬宫重演到如何演好反派，北欧风格真人角色扮演社群把实践经验写进了公开杂志。",
+    "tip": "先在首页找 Dancing with Monsters，再读 Adrian Hon 的 A Larp for Oneself，想想没有观众时为何还要表演。",
+    "access": "本次可直接阅读所核页面，未要求付费或登录。",
+    "limit": "核对首页选题并读了 Adrian Hon 的文章，未读完反派专题或参与线下活动。",
+    "record": "round2:11",
+    "id": "42aa0068f5422eec",
+    "domain": "www.nordiclarp.org",
+    "canonical": "https://www.nordiclarp.org/",
+    "paths": [
+      "round2:11"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "63de23c54e238e93",
+      "d7e4fa66b08408ba"
+    ],
+    "connections": [
+      {
+        "id": "63de23c54e238e93",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "d7e4fa66b08408ba",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Atlas zur deutschen Alltagssprache",
+    "url": "https://www.atlas-alltagssprache.de/brotchen/",
+    "source": "Atlas Alltagssprache Karten Brötchen Projekt deutsch regional Begriffe",
+    "trail": "德语搜各地早饭面包的叫法 → 德语日常语言地图 → 项目主页",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://www.atlas-alltagssprache.de/brotchen/",
+    "evidence": "面包词条说明 Schrippe 在柏林和勃兰登堡北部常用，Semmel 则可追溯到表示细面粉的词。首页说明发起人从 2003 年起组织调查。",
+    "selected": true,
+    "reason": "一张词汇地图引出两种解释，一种讲人们在哪儿这样说，另一种讲人们为什么这样说。日常用语就能当作地理线索。",
+    "zh": "面包的方言地图",
+    "summary": "研究者把德语区日常用词的地区差异绘成地图，一只小圆面包有好几种叫法。",
+    "tip": "从 Schrippe 的分布读起，再回目录找星期六的两种说法 Samstag 和 Sonnabend。",
+    "category": "语言地理",
+    "lang": "德语",
+    "type": "档案",
+    "tags": [
+      "方言",
+      "地图",
+      "饮食"
+    ],
+    "author": "Stephan Elspaß、Robert Möller",
+    "access": "词条公开免登录，其他费用未知",
+    "limit": "已读面包词条及项目说明，未参与问卷或逐项核对地图。",
+    "region": "德语区",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:13",
+    "id": "56357ecff815c7e6",
+    "domain": "www.atlas-alltagssprache.de",
+    "canonical": "https://www.atlas-alltagssprache.de/brotchen/",
+    "paths": [
+      "languages:13"
+    ],
+    "route": "日常事物考古",
+    "related": [
+      "eff0e5b768f94ffc",
+      "047cb6145a22bf2c"
+    ],
+    "connections": [
+      {
+        "id": "eff0e5b768f94ffc",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "047cb6145a22bf2c",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "JODI — Net Art since 1994",
+    "url": "https://dam.org/museum/artists_ui/artists/jodi/",
+    "source": "net art history list works web restoration old web art jodi my boyfriend came back from war rhizome online exhibition restored classics",
+    "trail": "以 1990 年代网络艺术为锚点 → 数字艺术博物馆艺术家年表",
+    "strategy": "时间",
+    "check": "已读",
+    "final": "https://dam.org/museum/artists_ui/artists/jodi/",
+    "evidence": "ASDFG 用两个页面跳转做动画，SOD 保留游戏机制却替换视觉元素，GeoGoo 改用地图。",
+    "selected": true,
+    "reason": "同一组创作者用跳转、游戏规则和地图做材料，作品之间的变化比单张截图更能启发交互设计。",
+    "zh": "把浏览器当作画布的 JODI",
+    "summary": "沿创作时间线研究两位艺术家如何重新解释网页、游戏与桌面。",
+    "tip": "先读 ASDFG 和 SOD 的两段简介，猜猜拆掉画面之后还剩下什么规则。",
+    "category": "网络艺术",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "界面",
+      "游戏改造",
+      "数字考古"
+    ],
+    "author": "Digital Art Museum",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已读年表并打开部分藏品页，未运行程序或测试原作。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:13",
+    "id": "6c249683a12205aa",
+    "domain": "dam.org",
+    "canonical": "https://dam.org/museum/artists_ui/artists/jodi/",
+    "paths": [
+      "indie:13"
+    ],
+    "route": "像素的另一生",
+    "related": [
+      "dd8f2a88d05c3b55",
+      "e545c99e86525ebf"
+    ],
+    "connections": [
+      {
+        "id": "dd8f2a88d05c3b55",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "e545c99e86525ebf",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "十条銀座博物館",
+    "url": "https://jujo-ginza.com/readings/?readings_cate=history",
+    "source": "https://jujo-ginza.com/readings/%E5%8D%81%E6%9D%A1%E9%8A%80%E5%BA%A7%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%80%80%E7%AC%AC16%E6%9C%9F%E5%B1%95%E3%83%BB%E7%A6%8F%E5%BC%95%E3%83%81%E3%83%A9%E3%82%B7%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7/",
+    "trail": "日语搜昭和老传单 → 第 16 期抽奖促销展 → 商店街博物馆往期目录",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://jujo-ginza.com/readings/?readings_cate=history",
+    "evidence": "第 16 期文章介绍 1994 年末头奖里有夏威夷旅行，1998 年夏季关岛游后，境外游从头奖中消失。往期目录还列出旧会员名册和儿童大会。",
+    "selected": true,
+    "reason": "从商店街仓库一叠抽奖广告里，可以读到人们当年最想赢到手的生活。奖项变化是局部观察，不能单凭这一条街推断整个经济走势。",
+    "zh": "商店街仓库博物馆",
+    "summary": "东京十条银座商店街翻出历年抽奖传单、纪念品和会刊，用它们讲街区自己的历史。",
+    "tip": "把第 12 期与第 16 期的促销传单摆在一起，找找哪些奖品后来消失了。",
+    "category": "日常历史",
+    "lang": "日语",
+    "type": "档案",
+    "tags": [
+      "广告",
+      "消费史",
+      "地方志"
+    ],
+    "author": "十条銀座商店街",
+    "access": "档案公开免登录，其他费用未知",
+    "limit": "已读目录与第 16 期图文说明，未逐页查看全部扫描件；专栏标注暂停更新。",
+    "region": "日本",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:36",
+    "id": "f4e0d6a2a5700cf6",
+    "domain": "jujo-ginza.com",
+    "canonical": "https://jujo-ginza.com/readings/?readings_cate=history",
+    "paths": [
+      "languages:36"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "e298c96a95921684",
+      "f3d7b2eff8cfd5da"
+    ],
+    "connections": [
+      {
+        "id": "e298c96a95921684",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      },
+      {
+        "id": "f3d7b2eff8cfd5da",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "The Blind Tourist with Adriene",
+    "url": "https://wfmu.org/playlists/TX",
+    "source": "https://news.ycombinator.com/item?id=23477771",
+    "trail": "2020 年 Radio Garden 讨论 → 读者推荐的声音旅行节目 → WFMU 节目档案",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://wfmu.org/playlists/TX",
+    "evidence": "目录逐期分开列出播放列表和弹窗播放器，2021 年 8 月 2 日一期以蟑螂为题，2022 年 6 月 20 日一期名为 a summer dream noir。",
+    "selected": true,
+    "reason": "从蟑螂、云或垃圾这样的主题切入旅行节目，选题本身就是一份声音采集灵感表。",
+    "zh": "盲游电台",
+    "summary": "一份按日期排列的声音旅行节目表，把地方广播、故事和语言编进同一系列。",
+    "tip": "先找 2021 年 8 月的 Cockroaches Revisited，再向前翻到 Waste，比较两期的选题。",
+    "category": "声音",
+    "lang": "英语",
+    "type": "档案",
+    "tags": [
+      "广播",
+      "旅行",
+      "声音拼贴"
+    ],
+    "author": "Adriene / WFMU",
+    "access": "目录免费且无需登录，播放限制未知",
+    "limit": "已读节目目录，蟑螂一期的播放列表未能读取，未试听。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:1",
+    "id": "da653cf1154fdc1e",
+    "domain": "wfmu.org",
+    "canonical": "https://wfmu.org/playlists/TX",
+    "paths": [
+      "indie:1"
+    ],
+    "route": "从声音到形状",
+    "related": [
+      "4a946367a28f5914",
+      "4bd3badba7a93367"
+    ],
+    "connections": [
+      {
+        "id": "4a946367a28f5914",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "4bd3badba7a93367",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "Watched",
+    "url": "https://www.watched.earth/",
+    "source": "https://news.ycombinator.com/item?id=50428907",
+    "trail": "Show HN 卫星过境讨论 → Watched → 新加坡滨海湾金沙示例",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://www.watched.earth/",
+    "evidence": "进入 Marina Bay Sands 地点页，读到坐标 1.283°N、103.861°E，以及已公开影像、可能拍摄、仅在范围内和过境的区分。",
+    "selected": true,
+    "reason": "把卫星飞过、可能拍摄和查到真实影像分开，能直观理解遥感证据的边界。",
+    "zh": "这周哪颗卫星看过这里",
+    "summary": "给一个地点找出最近七天的卫星过境和对应的公开影像。",
+    "tip": "选 Marina Bay Sands，先找 Watched，再对照 Could have pointed here，看看两者各自证明了什么。",
+    "category": "天文",
+    "type": "交互",
+    "tags": [
+      "卫星",
+      "遥感",
+      "地图"
+    ],
+    "author": "a585gupt（Show HN 发布者）",
+    "access": "官网说明免费免注册，计算需 JavaScript",
+    "limit": "已进入地点说明页，未运行轨道计算或核验当周图像。",
+    "lang": "英语",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:12",
+    "id": "4d1d6b22c76552ba",
+    "domain": "www.watched.earth",
+    "canonical": "https://www.watched.earth/",
+    "paths": [
+      "science:12"
+    ],
+    "route": "看见更小的世界",
+    "related": [
+      "15e7962bc14d59a0",
+      "72a575d3821f35f3"
+    ],
+    "connections": [
+      {
+        "id": "15e7962bc14d59a0",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "72a575d3821f35f3",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Aisle — IFDB Reviews",
+    "url": "https://ifdb.org/viewgame?id=j49crlvd62mhwuzu",
+    "source": "site:ifdb.org web playable choose your own adventure unusual game hypertext puzzle minimalist bird aisle For a Change play online",
+    "trail": "互动小说社区 → 回看 2007、2008 年有关单回合游戏的评论",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://ifdb.org/viewgame?id=j49crlvd62mhwuzu",
+    "evidence": "Matzerath 从反复尝试一个动作讨论真相如何显现，Jimmy Maher 则从购物车的文字描述读出孤独感。",
+    "selected": true,
+    "reason": "同一个动作就结束一局的设定，能让玩家在重玩时慢慢认识角色。两位读者解释了这个设计为何成立。",
+    "zh": "只许行动一次",
+    "summary": "互动小说社区的两篇老评论，剖析一个只能做一次选择的故事如何鼓励重玩。",
+    "tip": "在页内找 Nothing Quite Like It，再读 Romantic Isolation，比较两个人在意的细节。",
+    "category": "独立游戏",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "游戏评论",
+      "社区",
+      "叙事设计"
+    ],
+    "author": "IFDB 社区 / Matzerath、Jimmy Maher",
+    "access": "评论免费且无需登录，游戏访问条件未知",
+    "limit": "核查对象为公开评论，未游玩 Aisle。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:36",
+    "id": "63de23c54e238e93",
+    "domain": "ifdb.org",
+    "canonical": "https://ifdb.org/viewgame?id=j49crlvd62mhwuzu",
+    "paths": [
+      "indie:36"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "2bc5af3ab1b8e004",
+      "42aa0068f5422eec"
+    ],
+    "connections": [
+      {
+        "id": "2bc5af3ab1b8e004",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "42aa0068f5422eec",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Dichoso",
+    "url": "https://refranes.plazuela.es/",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://refranes.plazuela.es/",
+    "source": "https://pueblo.plazuela.es/",
+    "strategy": "作者",
+    "check": "实测",
+    "selected": true,
+    "trail": "Querencia → 页脚 Plazuela 栏的 Dichoso → Refranero → A falta de pan",
+    "topic": "谚语与语言游戏",
+    "lang": "西班牙语",
+    "evidence": "首页规则给三次机会。另用浏览器从 Refranero 打开 A caballo regalado 条目，核对西语释义、英文对应表达和例句栏。面包条目另列直译与英语谚语。",
+    "reason": "西语拿饼代替面包，英语拿半条面包聊胜于无。同一个念头换了两套画面，猜完再读例句，能看出逐字翻译会丢失什么。",
+    "sources": [
+      "https://pueblo.plazuela.es/"
+    ],
+    "edition": 3,
+    "zh": "猜谚语，查懂另一种说法",
+    "category": "语言游戏",
+    "type": "游戏",
+    "tags": [
+      "谚语",
+      "翻译",
+      "每日挑战"
+    ],
+    "author": "Plazuela",
+    "summary": "试试填补西班牙谚语的空缺，再到西英对照的谚语册里看同一个意思有几种说法。本次实测了查阅部分。",
+    "tip": "先试首页的 Completa un refrán，再进 Refranero 找 A falta de pan，比较两种语言里出现的食物。",
+    "access": "官网标明网页版免费、免注册，网页有广告。",
+    "limit": "实测谚语册索引与词条查阅，游戏部分只读过规则和练习题，未提交答案或核验每日更新。",
+    "firstReview": {
+      "check": "已读",
+      "evidence": "首页练习题有两处留空，每处四选一，规则给三次机会。谚语册中的面包条目把直译和英语对应说法分开，还用买不到音乐会门票改看直播来说明用法。",
+      "limit": "已读规则和练习题，已打开谚语册及面包条目，未提交答案或核验每日更新。",
+      "access": "官网标明网页版免费、免注册，网页有广告。"
+    },
+    "record": "trail_languages:2",
+    "id": "eff0e5b768f94ffc",
+    "domain": "refranes.plazuela.es",
+    "canonical": "https://refranes.plazuela.es/",
+    "paths": [
+      "trail_languages:2"
+    ],
+    "route": "日常事物考古",
+    "related": [
+      "fe2aa7d310b2d580",
+      "56357ecff815c7e6"
+    ],
+    "connections": [
+      {
+        "kind": "来源回溯",
+        "note": "市镇游戏页脚的 Plazuela 栏有 Dichoso，跟过去就能猜谚语。",
+        "proof": "https://pueblo.plazuela.es/",
+        "verified": "2026-12-26",
+        "id": "0f0d6477ded21324"
+      },
+      {
+        "id": "fe2aa7d310b2d580",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "56357ecff815c7e6",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "Gif Show",
+    "url": "https://archive.rhizome.org/exhibition/gifshow",
+    "source": "https://archive.rhizome.org/",
+    "trail": "Rhizome 展览年表 → 2006 年动图展",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://archive.rhizome.org/exhibition/gifshow/",
+    "evidence": "开幕活动有现场音乐与视觉演出，参展媒介还包括版画、现成品和雕塑，作者名单直接链接个人站。",
+    "selected": true,
+    "reason": "旧展页保留创作者链接，顺着这些入口已经找到一件针式打印机乐器。",
+    "zh": "动图走出屏幕",
+    "summary": "一场 2006 年的展览，把网络动图和基于动图的实体艺术放在一起。",
+    "tip": "从参展名单点 Paul Slocum，在他的乐器栏寻找 dot matrix synth。",
+    "category": "数字考古",
+    "lang": "英语",
+    "type": "档案",
+    "tags": [
+      "动图",
+      "展览",
+      "独立网站"
+    ],
+    "author": "Marisa Olson / Rhizome",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已沿两个作者链接进入个人站，未核验全部图片或外链。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:17",
+    "id": "dd8f2a88d05c3b55",
+    "domain": "archive.rhizome.org",
+    "canonical": "https://archive.rhizome.org/exhibition/gifshow/",
+    "paths": [
+      "indie:17"
+    ],
+    "route": "像素的另一生",
+    "related": [
+      "459419a5ba040eb6",
+      "6c249683a12205aa"
+    ],
+    "connections": [
+      {
+        "kind": "同一档案",
+        "note": "Rhizome 的档案目录列出 2009 年的 HTML Color Codes 和 2006 年的 Gif Show。",
+        "proof": "https://archive.rhizome.org/",
+        "verified": "2026-12-26",
+        "id": "479bc75b7c2ab919"
+      },
+      {
+        "id": "459419a5ba040eb6",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "6c249683a12205aa",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "Koblenzer Benefizkrimis – Filmmuseum",
+    "url": "https://koblenzer-benefizkrimis.de/filmmuseum/",
+    "source": "private Sammlung alte Kinos Deutschland Kino Geschichte Bilder Kinodatenbank",
+    "trail": "德语搜私人老影院收藏 → 公益侦探片团队 → 藏家的自述",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://koblenzer-benefizkrimis.de/filmmuseum/",
+    "evidence": "藏家自述从双八毫米设备起步，原计划买一台 35 毫米放映机后收手，后来竟收了 17 台，还收集售票亭与灯具。",
+    "selected": true,
+    "reason": "一份私人收藏如何从一个念头变成一座装不下的电影院，连为展览找场地时碰到的挫折也由当事人写下。",
+    "zh": "一个人的电影院",
+    "summary": "科布伦茨一位收藏者回忆自己怎样花上半个世纪，试图保留电影院里从放映室到售票亭的一切。",
+    "tip": "先看他本打算在哪一步停手，再往下找 1995 年展览的记录。",
+    "category": "电影史",
+    "lang": "德语",
+    "type": "阅读",
+    "tags": [
+      "放映机",
+      "私人收藏",
+      "口述史"
+    ],
+    "author": "Koblenzer Benefizkrimis",
+    "access": "文章公开免登录，其他费用未知",
+    "limit": "已读藏家自述，未播放地方电视报道，未独立核实藏品数量。",
+    "region": "德国",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:8",
+    "id": "e298c96a95921684",
+    "domain": "koblenzer-benefizkrimis.de",
+    "canonical": "https://koblenzer-benefizkrimis.de/filmmuseum/",
+    "paths": [
+      "languages:8"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "6eee47773d7c4aa8",
+      "f4e0d6a2a5700cf6"
+    ],
+    "connections": [
+      {
+        "id": "6eee47773d7c4aa8",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      },
+      {
+        "id": "f4e0d6a2a5700cf6",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "Frog Chorus",
+    "url": "https://frogchorus.com/",
+    "source": "https://v21.io/blog/announcing-frog-chorus",
+    "trail": "Downpour → V Buckenham 作品页 → Frog Chorus 发布文章 → 池塘",
+    "strategy": "作者",
+    "check": "已读",
+    "evidence": "原站介绍了按住吸气、松开发声和同池听见其他青蛙的机制。开发日志注明插画与最初创意来自 Viviane Schwarz，V Buckenham 负责编程和其他设计。",
+    "reason": "你可以表示自己在场，却不用找话题。这一条限制把普通的聊天空间变成了适合安静陪伴的地方。",
+    "final": "https://frogchorus.com/",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "edition": 3,
+    "selected": true,
+    "lang": "英语",
+    "zh": "只许蛙鸣的池塘",
+    "category": "独立互联网",
+    "type": "社区",
+    "tags": [
+      "声音",
+      "社交",
+      "交互设计"
+    ],
+    "author": "V Buckenham、Viviane Schwarz",
+    "summary": "在这个小小的社交空间里，大家都是池塘里的青蛙。你可以决定什么时候叫，叫得多响。",
+    "tip": "先等一会儿。若想让同池的人听见你，再按住吸气、松开回应。",
+    "limit": "仅阅读作者说明与站点介绍。没有向公共池塘发送蛙鸣，也未确认在线人数。",
+    "access": "说明页免登录可读，实时连接与费用未核实。",
+    "record": "trail_art:1",
+    "id": "4a946367a28f5914",
+    "domain": "frogchorus.com",
+    "canonical": "https://frogchorus.com/",
+    "paths": [
+      "trail_art:1"
+    ],
+    "route": "从声音到形状",
+    "related": [
+      "dead39505731057a",
+      "da653cf1154fdc1e"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "V Buckenham 的作品页同时列出 Downpour 和 Frog Chorus，青蛙插画由 Viviane Schwarz 完成。",
+        "proof": "https://v21.io/",
+        "verified": "2026-12-26",
+        "id": "d2b25d1d10aea289"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "一边用蛙鸣传递在场感，一边把实地录音放进地图。声音能告诉你身在何处吗？",
+        "id": "a027e539a84d7fee"
+      },
+      {
+        "id": "dead39505731057a",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "da653cf1154fdc1e",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "Archie G. Norcross’ Maine Forest Fire Maps (1918–22)",
+    "url": "https://publicdomainreview.org/collection/maine-forest-fire-maps",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://publicdomainreview.org/collection/maine-forest-fire-maps",
+    "source": "https://publicdomainreview.org/rss.xml",
+    "strategy": "链接",
+    "check": "已读",
+    "selected": true,
+    "trail": "The Public Domain Review → Archie G. Norcross’ Maine Forest Fire Maps (1918–22)",
+    "topic": "罕见图像与公共领域档案",
+    "lang": "英语",
+    "evidence": "档案含 1919 年缅因州 Double Top 瞭望站的图。每张以一座塔为中心，文中解释了地标与照准仪怎样配合定位烟柱。",
+    "reason": "试着把“我能从这里看到什么”当作地图边界。换一座塔，整个世界的中心和轮廓就跟着变了。",
+    "sources": [
+      "https://publicdomainreview.org/rss.xml"
+    ],
+    "edition": 2,
+    "zh": "站在火塔中心看世界",
+    "category": "历史地图",
+    "type": "档案",
+    "tags": [
+      "地图",
+      "森林",
+      "视觉设计"
+    ],
+    "author": "Archie G. Norcross · The Public Domain Review",
+    "summary": "缅因州的瞭望员把群山围成一圈。远处冒出烟柱时，他手边有一张专为这座塔画的地图。",
+    "tip": "从 1919 年 Double Top 那张图开始。挑一处山峰，从圆心向它画一条想象中的线，再换一座塔。",
+    "access": "本次可直接阅读所核页面，未要求付费或登录。",
+    "limit": "已读馆藏说明和图注，未核对每张图的地标或复现定位。",
+    "record": "round2:6",
+    "id": "26ab16ecc45f8774",
+    "domain": "publicdomainreview.org",
+    "canonical": "https://publicdomainreview.org/collection/maine-forest-fire-maps",
+    "paths": [
+      "round2:6"
+    ],
+    "route": "地图之外",
+    "related": [
+      "90472912b9b22783",
+      "baeb61f970cbf024"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "地图围绕一个点展开，试着换个问题。站在这里能看多远？一滴雨从这里能走多远？",
+        "id": "768983e2a281d963"
+      },
+      {
+        "id": "90472912b9b22783",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "baeb61f970cbf024",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "衣類のタグは洗濯できるメモ帳",
+    "url": "https://dailyportalz.jp/kiji/tag-printer-benri",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://dailyportalz.jp/kiji/tag-printer-benri",
+    "source": "https://dailyportalz.jp/feed/headline",
+    "strategy": "链接",
+    "check": "已读",
+    "selected": true,
+    "trail": "デイリーポータルZ → 衣類のタグは洗濯できるメモ帳",
+    "topic": "日常观察与个人实验",
+    "lang": "日语",
+    "evidence": "作者起先想给自制玩偶签名，后来把健身物品清单缝到包上，又把德川十五代将军印在布带上。",
+    "reason": "纸条会丢，提醒软件又得记得打开。把提示缝在每次出门都要带的包上，是个很容易借用的设计。",
+    "sources": [
+      "https://dailyportalz.jp/feed/headline"
+    ],
+    "edition": 2,
+    "zh": "把备忘录缝在包上",
+    "category": "硬件创作",
+    "type": "阅读",
+    "tags": [
+      "DIY",
+      "日常设计",
+      "织物"
+    ],
+    "author": "とりもちうずら",
+    "summary": "从给玩偶签名到给健身包缝上清单，一台标签机变成了可水洗的记事本。",
+    "tip": "找到装书的束口袋，猜猜作者为什么要随身携带十五位将军。",
+    "access": "本次可直接阅读所核页面，未要求付费或登录。",
+    "limit": "已读第一页图文，未自行打印或测试耐洗性。",
+    "record": "round2:1",
+    "id": "fe2aa7d310b2d580",
+    "domain": "dailyportalz.jp",
+    "canonical": "https://dailyportalz.jp/kiji/tag-printer-benri",
+    "paths": [
+      "round2:1"
+    ],
+    "route": "日常事物考古",
+    "related": [
+      "c51f473da3be18b4",
+      "eff0e5b768f94ffc"
+    ],
+    "connections": [
+      {
+        "id": "c51f473da3be18b4",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      },
+      {
+        "id": "eff0e5b768f94ffc",
+        "kind": "主题路线",
+        "note": "日常事物考古"
+      }
+    ]
+  },
+  {
+    "name": "Collection Binétruy",
+    "url": "https://collection-binetruy.com/",
+    "source": "collectionneur musée virtuel objets insolites plaques émaillées anciennes numéros collection privée France site personnel",
+    "trail": "法语搜民间奇物博物馆 → 家庭收藏 → 光学玩具目录",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://collection-binetruy.com/",
+    "evidence": "点入 https://collection-binetruy.com/catalogue.html ，光学游戏与玩具一栏标有 1028，魔灯一栏标有 891。首页对收藏年数有两种说法，故只记数十年。",
+    "selected": true,
+    "reason": "把电影出现前的视觉把戏拆成影子、变形画、魔灯等家族，适合给今天的创意编程寻找机械祖先。",
+    "zh": "电影诞生前的玩具",
+    "summary": "Binétruy 一家把数十年收集的魔灯、视错觉玩具和活动影像装置整理成图录。",
+    "tip": "点击 Visitez notre collection，先看 ANAMORPHOSES，再看 OMBRES，猜两种把戏各需要什么光源。",
+    "category": "光学艺术",
+    "lang": "法语",
+    "type": "档案",
+    "tags": [
+      "光学",
+      "幻灯",
+      "私人收藏"
+    ],
+    "author": "François Binétruy 及家人",
+    "access": "目录公开免登录，其他费用未知",
+    "limit": "已查分类目录，未测试站内搜索或核对每件藏品。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:15",
+    "id": "459419a5ba040eb6",
+    "domain": "collection-binetruy.com",
+    "canonical": "https://collection-binetruy.com/",
+    "paths": [
+      "languages:15"
+    ],
+    "route": "像素的另一生",
+    "related": [
+      "198d930f37ef940a",
+      "dd8f2a88d05c3b55"
+    ],
+    "connections": [
+      {
+        "id": "198d930f37ef940a",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      },
+      {
+        "id": "dd8f2a88d05c3b55",
+        "kind": "主题路线",
+        "note": "像素的另一生"
+      }
+    ]
+  },
+  {
+    "name": "Schweizerisches Zündholzmuseum",
+    "url": "https://www.zuendholzmuseum.ch/de/sammlung.html",
+    "source": "Sammlung Zündholzetiketten Museum Streichhölzer online privat Deutschland Bilder",
+    "trail": "德语搜火花收藏 → 瑞士火柴博物馆 → 厂商目录",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://www.zuendholzmuseum.ch/de/sammlung.html",
+    "evidence": "馆方说明约有四万件数字化藏品，另在 https://www.zuendholzmuseum.ch/de/katalogettik.html 按厂家列出 AKE00001、FFE00001 等火花目录号。",
+    "selected": true,
+    "reason": "比一张漂亮的旧包装更有意思的是，博物馆如何按工厂和目录号把随手丢掉的消费品变成工业史料。",
+    "zh": "瑞士火柴博物馆",
+    "summary": "给火柴盒、火柴簿与小小的商标建一座能按厂商查阅的档案馆。",
+    "tip": "进入 Zündholz-Etiketten，找找 Frutigen 和 Fleurier 两地的工厂分别留下哪些编号。",
+    "category": "设计史",
+    "lang": "德语",
+    "type": "档案",
+    "tags": [
+      "包装",
+      "工业史",
+      "火花"
+    ],
+    "author": "Schweizerisches Zündholzmuseum",
+    "access": "在线目录公开免登录，其他费用未知",
+    "limit": "已读馆藏和标签目录，未下载目录文件，数量采用馆方说明。",
+    "region": "瑞士",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:14",
+    "id": "6eee47773d7c4aa8",
+    "domain": "www.zuendholzmuseum.ch",
+    "canonical": "https://www.zuendholzmuseum.ch/de/sammlung.html",
+    "paths": [
+      "languages:14"
+    ],
+    "route": "城市表面之下",
+    "related": [
+      "1108d41339b8cbf4",
+      "e298c96a95921684"
+    ],
+    "connections": [
+      {
+        "id": "1108d41339b8cbf4",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      },
+      {
+        "id": "e298c96a95921684",
+        "kind": "主题路线",
+        "note": "城市表面之下"
+      }
+    ]
+  },
+  {
+    "name": "Cartes postales sonores Acoucité",
+    "url": "https://cartes-sonores.acoucite.org/",
+    "source": "inventaire patrimoine sonore cartes postales sonores ambiances France Bretagne promenades sonores archives",
+    "trail": "法语搜声音明信片 → Acoucité → 罗讷河驳船专题",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://cartes-sonores.acoucite.org/",
+    "evidence": "在 https://cartes-sonores.acoucite.org/category/peniche-val-de-rhone/ 读到《Les bruits de l’eau》，以石子落水后扩大的同心圆配合录音链接。",
+    "selected": true,
+    "reason": "一段水声就能写成地理明信片。原站还允许通过想象重构声景，给个人采风提供了很容易仿做的形式。",
+    "zh": "声音明信片",
+    "summary": "用现场录音、图画和文字写地方小景，沿罗讷河驳船专题读听觉日记。",
+    "tip": "进 Péniche Val de Rhône，先读 Les bruits de l’eau 的几行文字，再尝试听声音是否符合想象。",
+    "category": "声音艺术",
+    "lang": "法语",
+    "type": "档案",
+    "tags": [
+      "录音",
+      "河流",
+      "声景"
+    ],
+    "author": "Acoucité",
+    "access": "专题可免登录阅读，播放费用未知",
+    "limit": "已读专题与录音说明，未播放音频；地图提示需要 JavaScript。",
+    "region": "法国",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:16",
+    "id": "dead39505731057a",
+    "domain": "cartes-sonores.acoucite.org",
+    "canonical": "https://cartes-sonores.acoucite.org/",
+    "paths": [
+      "languages:16"
+    ],
+    "route": "从声音到形状",
+    "related": [
+      "a027e539a84d7fee",
+      "4a946367a28f5914"
+    ],
+    "connections": [
+      {
+        "id": "a027e539a84d7fee",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "4a946367a28f5914",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "The Hibiscus Hunter",
+    "url": "https://thehibiscushunter.com/",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "final": "https://thehibiscushunter.com/",
+    "source": "https://thesandhunter.com/",
+    "strategy": "作者",
+    "check": "实测",
+    "selected": true,
+    "trail": "The Sand Hunter → More nature sites 中点名的同作者项目 → The Hunter 汇总页 → 查看同域首页",
+    "topic": "城市漫游与自然观察",
+    "lang": "英语",
+    "evidence": "首次点击 Flower Walk 提示先放大至街区。放大后点开 Encinitas 附近的聚合标记，再打开列表、添加两朵花并点 Walk these，出现两站行程，页面估算直线距离约 0.9 英里。点击 End walk 后面板关闭。",
+    "reason": "把想看的花变成一次散步的停靠点。和沙粒收藏相比，同一位观察者把记录地点这件事变成了设计路线的工具。",
+    "sources": [
+      "https://thesandhunter.com/",
+      "https://thehibiscushunter.com/hunter"
+    ],
+    "edition": 3,
+    "zh": "跟着花色去散步",
+    "category": "城市自然",
+    "type": "交互",
+    "tags": [
+      "植物",
+      "地图",
+      "城市",
+      "步行"
+    ],
+    "author": "The Hunter",
+    "summary": "一座按花色和位置浏览的扶桑花地图，可以把选中的花串成步行路线。",
+    "tip": "先放大地图，点有数字的花簇进入街区。按 Flower Walk，给两朵花分别点 Add to walk，再用 Walk these 预览。只从公共步道观赏。",
+    "access": "桌面浏览器免登录、未付费即可选花并生成行程预览。无需提供个人位置。",
+    "limit": "实测站内选花和行程预览。未使用定位或 Google Maps，未验证实际步行距离、花期与现场情况。",
+    "firstReview": {
+      "check": "已读",
+      "evidence": "原站列有颜色筛选、Flower Rolodex 和 Flower Walk。步行说明写明可从当前地图范围逐朵加入清单，生成带编号的停靠点，还能转到 Google Maps 查看步行方向。",
+      "limit": "已读操作说明，网页工具所见地图数据仍在加载，未验证花朵分布、实际花期或路线生成。",
+      "access": "可直接阅读使用说明，有邮箱登录和商店入口。路线功能的注册要求与费用未知。"
+    },
+    "record": "trail_science:2",
+    "id": "6d526c310529b048",
+    "domain": "thehibiscushunter.com",
+    "canonical": "https://thehibiscushunter.com/",
+    "paths": [
+      "trail_science:2"
+    ],
+    "route": "看见更小的世界",
+    "related": [
+      "12db21c3b4403df9",
+      "15e7962bc14d59a0"
+    ],
+    "connections": [
+      {
+        "kind": "同一作者",
+        "note": "沙粒猎人在 More nature sites 介绍了自己的扶桑花观察站，经作者汇总页可找到花朵地图。",
+        "proof": "https://thesandhunter.com/",
+        "verified": "2026-12-26",
+        "id": "99814af8fcf06fba"
+      },
+      {
+        "kind": "跨题联想",
+        "note": "同一条步行路线，低头记录井盖，抬头就能记录花色。",
+        "id": "1108d41339b8cbf4"
+      },
+      {
+        "id": "12db21c3b4403df9",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      },
+      {
+        "id": "15e7962bc14d59a0",
+        "kind": "主题路线",
+        "note": "看见更小的世界"
+      }
+    ]
+  },
+  {
+    "name": "Poincake",
+    "url": "https://uonr.github.io/poincake/",
+    "source": "https://news.ycombinator.com/item?id=48372138",
+    "trail": "Show HN 非欧几里得笔记 → 演示页 → 作者仓库",
+    "strategy": "社区",
+    "check": "已读",
+    "final": "https://uonr.github.io/poincake/",
+    "evidence": "演示页没有可抽取文字。仓库说明使用 {3,7} 双曲镶嵌和 AGPL-3.0 许可。原帖解释拖动时的空间畸变。",
+    "selected": true,
+    "reason": "把大量笔记放进有限圆盘，中心清晰、远处压缩的思路尤其适合借鉴到个人资源地图。",
+    "zh": "把无限笔记塞进圆盘",
+    "summary": "用庞加莱圆盘安排笔记，让双曲几何成为浏览思路的一种方式。",
+    "tip": "用几个虚构词条做实验，尝试把边缘的笔记拖到视野中央，看周围的间距如何变化。",
+    "category": "数学",
+    "type": "工具",
+    "tags": [
+      "几何",
+      "可视化",
+      "开源",
+      "笔记"
+    ],
+    "author": "uonr",
+    "access": "网页入口可达，保存、注册及费用未知",
+    "limit": "只读作者说明与源码仓库，未验证画布操作及保存行为。",
+    "lang": "英语",
+    "code": "https://github.com/uonr/poincake",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "science:37",
+    "id": "90472912b9b22783",
+    "domain": "uonr.github.io",
+    "canonical": "https://uonr.github.io/poincake/",
+    "paths": [
+      "science:37"
+    ],
+    "route": "地图之外",
+    "related": [
+      "bfbf8c9507672f11",
+      "26ab16ecc45f8774"
+    ],
+    "connections": [
+      {
+        "id": "bfbf8c9507672f11",
+        "kind": "主题路线",
+        "note": "地图之外"
+      },
+      {
+        "id": "26ab16ecc45f8774",
+        "kind": "主题路线",
+        "note": "地图之外"
+      }
+    ]
+  },
+  {
+    "name": "MAZE: Playing Between Image and Text",
+    "url": "https://broadlytextual.com/2020/02/12/maze-playing-between-image-and-text/",
+    "source": "Christopher Manson maze 1985 puzzle room 1 choose door site maze book online game",
+    "trail": "追查 1985 年纸上迷宫 → 2020 年图文解谜研究",
+    "strategy": "时间",
+    "check": "已读",
+    "final": "https://broadlytextual.com/2020/02/12/maze-playing-between-image-and-text/",
+    "evidence": "作者分析了第 1 室的左右页和第 26 室的钟，指出画面没有出现交谈中的人物，难以确定画面与对白的先后顺序。",
+    "selected": true,
+    "reason": "当一幅画既可能在对话前也可能在对话后，线索就有了两种读法。这是可以直接借来设计谜题的技巧。",
+    "zh": "迷宫藏在跨页之间",
+    "summary": "Dylan Caskie 拆解一本由 45 个房间组成的谜题书，追踪插图和对白如何互相误导。",
+    "tip": "读到 Room 26 时停一下，先判断图里的钟是在对白之前还是之后。",
+    "category": "独立游戏",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "解谜",
+      "视觉叙事",
+      "纸上游戏"
+    ],
+    "author": "Dylan Caskie / Broadly Textual Pub",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已读案例分析，未独立解完整本书；文章含谜题提示。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:42",
+    "id": "de6393e17969ebd1",
+    "domain": "broadlytextual.com",
+    "canonical": "https://broadlytextual.com/2020/02/12/maze-playing-between-image-and-text/",
+    "paths": [
+      "indie:42"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "af7942d8de3578f7",
+      "2bc5af3ab1b8e004"
+    ],
+    "connections": [
+      {
+        "id": "af7942d8de3578f7",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "2bc5af3ab1b8e004",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Mapa Sonoro de México",
+    "url": "https://mapasonoro.cultura.gob.mx/",
+    "source": "archivo sonoro mapa México sonidos urbanos puestos vendedores ambulantes fonoteca pregones",
+    "trail": "西语搜墨西哥街头声音 → 文化部门的声音地图",
+    "strategy": "检索",
+    "check": "已读",
+    "final": "https://mapasonoro.cultura.gob.mx/",
+    "evidence": "原站说明点选地图上的录音听声音，贡献者需注册、在录音地点放置图钉，并提供设备信息，由团队听审后发布。",
+    "selected": true,
+    "reason": "把听觉发现和录音设备、发生地点、投稿审核连在一起。能为个人收藏中如何保留现场背景提供参照。",
+    "zh": "墨西哥声音地图",
+    "summary": "墨西哥国家声音档案馆邀请公众用带位置的录音一起绘制听觉地图。",
+    "tip": "从 Buscar dirección 搜一个熟悉的地名，尝试找附近的声音，再换到远离城市的地点。",
+    "category": "声音地理",
+    "lang": "西班牙语",
+    "type": "交互",
+    "tags": [
+      "声景",
+      "录音",
+      "地图"
+    ],
+    "author": "Fonoteca Nacional de México",
+    "access": "说明页公开，投稿需注册；播放条件及费用未知",
+    "limit": "已读使用说明，工具所见音频区显示加载中，未验证地图与播放。",
+    "region": "墨西哥",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:27",
+    "id": "a027e539a84d7fee",
+    "domain": "mapasonoro.cultura.gob.mx",
+    "canonical": "https://mapasonoro.cultura.gob.mx/",
+    "paths": [
+      "languages:27"
+    ],
+    "route": "从声音到形状",
+    "related": [
+      "ee712ec0b133d801",
+      "dead39505731057a"
+    ],
+    "connections": [
+      {
+        "kind": "跨题联想",
+        "note": "一边用蛙鸣传递在场感，一边把实地录音放进地图。声音能告诉你身在何处吗？",
+        "id": "4a946367a28f5914"
+      },
+      {
+        "id": "ee712ec0b133d801",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "dead39505731057a",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "All the Adventures | Renga in Blue",
+    "url": "https://bluerenga.blog/all-the-adventures/",
+    "source": "https://ooh.directory/blogs/uncategorizable/completionists/",
+    "trail": "ooh.directory → uncategorizable/completionists",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://bluerenga.blog/all-the-adventures/",
+    "evidence": "总索引按游玩顺序排列，还分别给困难长篇、设计案例开了入口，举例包括 Zork 和 The Queen of Phobos。",
+    "selected": true,
+    "reason": "同一位玩家反复遇到的谜题能串起交互设计史，读者还可以按自己的耐心选择入口。",
+    "zh": "冒险游戏编年试玩",
+    "summary": "按年代追踪文字冒险的个人游玩记录，另开几条按难度和设计分岔的阅读路线。",
+    "tip": "从设计案例 The Queen of Phobos 读起，再去长篇组看看 Zork。",
+    "category": "游戏史",
+    "type": "阅读",
+    "tags": [
+      "文字冒险",
+      "交互设计"
+    ],
+    "author": "Renga in Blue",
+    "limit": "已读索引，未运行游戏。",
+    "lang": "英语",
+    "access": "所读页面公开免登录，其他费用未知",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "directories:2",
+    "id": "af7942d8de3578f7",
+    "domain": "bluerenga.blog",
+    "canonical": "https://bluerenga.blog/all-the-adventures/",
+    "paths": [
+      "directories:2"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "524c0470cb5cf487",
+      "de6393e17969ebd1"
+    ],
+    "connections": [
+      {
+        "id": "524c0470cb5cf487",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "de6393e17969ebd1",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Phonemica",
+    "url": "http://phonemica.net/",
+    "source": "https://languageresources.github.io/2018/06/24/%E6%9C%B1%E8%BF%B0%E6%89%BF_%E4%B9%A1%E9%9F%B3%E8%8B%91/",
+    "trail": "中文搜方言录音地图 → 世界语言资源平台 2018 年介绍 → 原站精选录音",
+    "strategy": "链接",
+    "check": "已读",
+    "final": "https://phonemica.net/",
+    "evidence": "原站按地点和语言变体列出讲述者，中坜海陆客语有《我的阿公》，泰雅语有《射太陽的故事》，提供简繁中文选项。",
+    "selected": true,
+    "reason": "同一个入口同时保留说话地点、具体语言变体和私人叙事，能把地理距离与文化差异放在一起观察。",
+    "zh": "乡音苑",
+    "summary": "按地域与语言找民间讲述者留下的方言故事，从祖辈回忆到地方传说。",
+    "tip": "先找中坜的《我的阿公》，再沿 Hakka 标签寻找另一地的讲述者。",
+    "category": "语言与声音",
+    "lang": "中文",
+    "type": "档案",
+    "tags": [
+      "方言",
+      "口述史",
+      "录音"
+    ],
+    "author": "Phonemica",
+    "access": "精选目录公开免登录，另有注册入口；播放条件和费用未知",
+    "limit": "已读目录，未播放录音或检查转写。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "languages:7",
+    "id": "ee712ec0b133d801",
+    "domain": "phonemica.net",
+    "canonical": "https://phonemica.net/",
+    "paths": [
+      "languages:7"
+    ],
+    "route": "从声音到形状",
+    "related": [
+      "d80d8dd726889520",
+      "a027e539a84d7fee"
+    ],
+    "connections": [
+      {
+        "id": "d80d8dd726889520",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      },
+      {
+        "id": "a027e539a84d7fee",
+        "kind": "主题路线",
+        "note": "从声音到形状"
+      }
+    ]
+  },
+  {
+    "name": "WELCOME TO ZORK: Stories You Can Play",
+    "url": "https://uwaterloo.ca/computer-museum/exhibits/welcome-zork-stories-you-can-play",
+    "source": "hypertext fiction HTML links online clickable HTML adventure play game web 1990s labyrinth maze click links Borges hyperfiction",
+    "trail": "回看文字游戏的演变 → 滑铁卢大学计算机博物馆专题展",
+    "strategy": "时间",
+    "check": "已读",
+    "final": "https://uwaterloo.ca/computer-museum/exhibits/welcome-zork-stories-you-can-play",
+    "evidence": "展览从输入指令的 Lost Pig 和自选冒险书转到 Twine，还标出了海底冒险决策树的出处。",
+    "selected": true,
+    "reason": "把键入命令、按页码翻书和点击词语放在同一展览中，很适合选定自己下一部互动故事的操作方式。",
+    "zh": "可以玩的故事",
+    "summary": "一场追踪文字冒险如何跨越纸张、命令行与网页的线上展览。",
+    "tip": "找 Journey Under the Sea 的分支图，挑一个决策点，试着把它改写成输入指令。",
+    "category": "独立游戏",
+    "lang": "英语",
+    "type": "档案",
+    "tags": [
+      "文字冒险",
+      "游戏设计",
+      "超文本"
+    ],
+    "author": "University of Waterloo Computer Museum",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "已阅读展板并查阅分支图出处，未运行展中游戏。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:30",
+    "id": "524c0470cb5cf487",
+    "domain": "uwaterloo.ca",
+    "canonical": "https://uwaterloo.ca/computer-museum/exhibits/welcome-zork-stories-you-can-play",
+    "paths": [
+      "indie:30"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "bb428e791de25736",
+      "af7942d8de3578f7"
+    ],
+    "connections": [
+      {
+        "id": "bb428e791de25736",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "af7942d8de3578f7",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "C.E.J. Pacian's Text Games",
+    "url": "https://pacian.neocities.org/",
+    "source": "hypertext fiction HTML links online clickable HTML adventure play game web 1990s labyrinth maze click links Borges hyperfiction",
+    "trail": "从早期文字冒险追到仍在个人站发布游戏的作者",
+    "strategy": "作者",
+    "check": "已读",
+    "final": "https://pacian.neocities.org/",
+    "evidence": "作者为每部作品分别写题材、操作和目标读者，2025 年的两部作品分别让精灵用物品名移动、让集邮者卷入超现实冲突。",
+    "selected": true,
+    "reason": "同一个作者用命令输入和超文本链接做截然不同的游戏，选游戏时能先判断自己是否喜欢这种操作。",
+    "zh": "文字游戏作坊",
+    "summary": "一位独立作者按年份陈列自制文字冒险，每部都解释操作方式和适合人群。",
+    "tip": "对照 Ancient Treasure, Secret Spider 和 Philateloids 下的 What it’s like，选出自己想试的交互方式。",
+    "category": "独立游戏",
+    "lang": "英语",
+    "type": "档案",
+    "tags": [
+      "个人主页",
+      "文字冒险",
+      "游戏机制"
+    ],
+    "author": "C.E.J. Pacian",
+    "access": "目录免费且无需注册，各游戏条件未知",
+    "limit": "已阅读项目说明并进入一款游戏的发布页，未游玩或下载。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:31",
+    "id": "bb428e791de25736",
+    "domain": "pacian.neocities.org",
+    "canonical": "https://pacian.neocities.org/",
+    "paths": [
+      "indie:31"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "d2b25d1d10aea289",
+      "524c0470cb5cf487"
+    ],
+    "connections": [
+      {
+        "id": "d2b25d1d10aea289",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "524c0470cb5cf487",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Downpour",
+    "url": "https://downpour.games/",
+    "source": "http://v21.io/blog/",
+    "trail": "ooh.directory · 游戏 → v21 | Blog → Downpour",
+    "lang": "英语",
+    "strategy": "作者",
+    "discovered": "2026-12-26",
+    "check": "已读",
+    "evidence": "官方说明可把照片、手绘和文字拼成页面，再用链接串起选择。站上给出多件玩家作品和创作订阅条件。",
+    "reason": "它给了手机相册一个新用途。把同一张照片里的两处细节接到不同页面，就有了一道可玩的选择题。",
+    "edition": 2,
+    "verified": "2026-12-26",
+    "final": "https://downpour.games/",
+    "selected": true,
+    "zh": "把手机相册变成分支故事",
+    "category": "创意工具",
+    "type": "工具",
+    "tags": [
+      "拼贴",
+      "摄影",
+      "游戏设计"
+    ],
+    "author": "V Buckenham",
+    "summary": "把照片、手绘和几句话拼成一页，再把不同位置连到下一页。做好的故事可以发链接给朋友玩。",
+    "tip": "在首页找 kittens，先玩一局。然后想想你家门口的照片上，哪两件东西可以通往不同的故事。",
+    "access": "官方说明创作可免账号，更多上传及外部链接需要可选订阅。",
+    "limit": "已读官方创作说明，另测了示例作品。未安装手机端或尝试制作、发布。",
+    "record": "round2:19",
+    "id": "d2b25d1d10aea289",
+    "domain": "downpour.games",
+    "canonical": "https://downpour.games/",
+    "paths": [
+      "round2:19"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "412253c121052829",
+      "bb428e791de25736"
+    ],
+    "connections": [
+      {
+        "kind": "原站链接",
+        "note": "Downpour 首页把 holly 的找猫游戏列为示例，入口是 their adorable kittens。",
+        "proof": "https://downpour.games/",
+        "verified": "2026-12-26",
+        "id": "412253c121052829"
+      },
+      {
+        "kind": "同一作者",
+        "note": "V Buckenham 的作品页同时列出 Downpour 和 Frog Chorus，青蛙插画由 Viviane Schwarz 完成。",
+        "proof": "https://v21.io/",
+        "verified": "2026-12-26",
+        "id": "4a946367a28f5914"
+      },
+      {
+        "kind": "同一作者",
+        "note": "V Buckenham 既制作了照片故事工具，也在网页作品栏列出了 Display Case。",
+        "proof": "https://v21.io/",
+        "verified": "2026-12-26",
+        "id": "3a1c13c2ff59e9f0"
+      },
+      {
+        "id": "bb428e791de25736",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Where’s Madeleine?",
+    "url": "https://downpour.games/~holly/where-s-madeleine",
+    "source": "https://downpour.games/",
+    "trail": "ooh.directory · 游戏 → v21 | Blog → Downpour → Where’s Madeleine?",
+    "lang": "英语",
+    "strategy": "链接",
+    "discovered": "2026-12-26",
+    "check": "实测",
+    "evidence": "浏览器点击标题进入 oy7 提示，点提示回到 6sn，再点猫进入 ekr，看见楼梯上睡觉的猫和成功提示。再点照片进入 2b4 的下一轮寻找。",
+    "reason": "通常点错只会没反应。这里连标题都替作者接了一句玩笑，几张猫照就能教会你怎样玩。",
+    "edition": 2,
+    "verified": "2026-12-26",
+    "final": "https://downpour.games/~holly/where-s-madeleine",
+    "selected": true,
+    "zh": "玛德琳躲在哪儿？",
+    "category": "独立游戏",
+    "type": "游戏",
+    "tags": [
+      "猫",
+      "摄影",
+      "互动叙事"
+    ],
+    "author": "holly",
+    "summary": "一只叫 Madeleine 的猫，一叠随手拍的照片。画面和文字都可能藏着下一步，走错也有戏。",
+    "tip": "故意先点标题，读完回应再点回照片。这一次，试着把猫从背景里找出来。",
+    "access": "浏览器直接游玩，所测部分无需登录或付费。",
+    "limit": "实测标题误触、返回、找到第一只猫和进入下一幕。未走完所有分支。",
+    "record": "round2:20",
+    "id": "412253c121052829",
+    "domain": "downpour.games",
+    "canonical": "https://downpour.games/~holly/where-s-madeleine",
+    "paths": [
+      "round2:20"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "267c186b77747cbf",
+      "d2b25d1d10aea289"
+    ],
+    "connections": [
+      {
+        "kind": "来源回溯",
+        "note": "Downpour 首页把 holly 的找猫游戏列为示例，入口是 their adorable kittens。",
+        "proof": "https://downpour.games/",
+        "verified": "2026-12-26",
+        "id": "d2b25d1d10aea289"
+      },
+      {
+        "id": "267c186b77747cbf",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  },
+  {
+    "name": "Olia Lialina: My Boyfriend Came Back From The War. online since 1996",
+    "url": "https://aaaan.net/olia-lialina-20-years-of-my-boyfriend-came-back-from-the-war/",
+    "source": "net art history list works web restoration old web art jodi my boyfriend came back from war rhizome online exhibition restored classics",
+    "trail": "回溯 1996 年的超文本作品 → 2016 年二十周年展访谈",
+    "strategy": "时间",
+    "check": "已读",
+    "final": "https://aaaan.net/olia-lialina-20-years-of-my-boyfriend-came-back-from-the-war/",
+    "evidence": "访谈从电影评论与策展经历谈起，前文交代 2000 年建立网络博物馆收集回应作品的缘由，还提到 Twine 社群的解读。",
+    "selected": true,
+    "reason": "能看到同一段网页叙事如何被新一代创作者当作创作工具的先例。",
+    "zh": "一部网页短剧的二十年",
+    "summary": "策展人访谈 Olia Lialina，追踪一部 1996 年的超文本短剧及其二十年的改编史。",
+    "tip": "先看展览列出的改编者，再从采访里找作者如何从电影走到网页。",
+    "category": "数字考古",
+    "lang": "英语",
+    "type": "阅读",
+    "tags": [
+      "超文本",
+      "口述史",
+      "独立创作"
+    ],
+    "author": "Annet Dekker / Olia Lialina",
+    "access": "当前页面免费可读，无需注册",
+    "limit": "读过访谈和展览背景，未运行 1996 年原作。",
+    "discovered": "2026-12-26",
+    "verified": "2026-12-26",
+    "record": "indie:15",
+    "id": "267c186b77747cbf",
+    "domain": "aaaan.net",
+    "canonical": "https://aaaan.net/olia-lialina-20-years-of-my-boyfriend-came-back-from-the-war/",
+    "paths": [
+      "indie:15"
+    ],
+    "route": "在故事里岔路",
+    "related": [
+      "7d73e016a762c796",
+      "412253c121052829"
+    ],
+    "connections": [
+      {
+        "id": "7d73e016a762c796",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      },
+      {
+        "id": "412253c121052829",
+        "kind": "主题路线",
+        "note": "在故事里岔路"
+      }
+    ]
+  }
+]

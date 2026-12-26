@@ -1,0 +1,7 @@
+/build/
+/data/discovery/inbox.jsonl
+/data/discovery/runs/
+__pycache__/
+.env
+*.sqlite
+treasure-library*.json

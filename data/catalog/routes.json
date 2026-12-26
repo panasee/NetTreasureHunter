@@ -1,0 +1,254 @@
+{
+  "优先体验": [
+    "science:16",
+    "languages:1",
+    "science:39",
+    "indie:29",
+    "science:17",
+    "languages:24",
+    "indie:37",
+    "science:1",
+    "languages:41",
+    "languages:26",
+    "science:3",
+    "languages:40",
+    "science:36",
+    "indie:6",
+    "science:18"
+  ],
+  "意外发现": [
+    "directories:156",
+    "indie:24",
+    "languages:29",
+    "directories:43",
+    "indie:44"
+  ],
+  "路线": {
+    "像素的另一生": [
+      "directories:156",
+      "languages:40",
+      "indie:16",
+      "trail_art:2",
+      "science:38",
+      "indie:13",
+      "indie:17",
+      "languages:15"
+    ],
+    "城市表面之下": [
+      "languages:1",
+      "trail_languages:1",
+      "directories:16",
+      "languages:39",
+      "science:41",
+      "languages:36",
+      "languages:8",
+      "languages:14"
+    ],
+    "从声音到形状": [
+      "science:16",
+      "science:3",
+      "trail_science:1",
+      "indie:24",
+      "indie:6",
+      "indie:1",
+      "trail_art:1",
+      "languages:16",
+      "languages:27",
+      "languages:7"
+    ],
+    "一滴水的旅程": [
+      "science:39",
+      "languages:29",
+      "languages:33",
+      "science:1",
+      "science:22",
+      "science:18"
+    ],
+    "看见更小的世界": [
+      "science:17",
+      "science:7",
+      "science:2",
+      "round2:8",
+      "science:6",
+      "science:12",
+      "languages:24",
+      "trail_science:2"
+    ],
+    "地图之外": [
+      "indie:37",
+      "indie:38",
+      "science:11",
+      "trail_art:4",
+      "languages:26",
+      "science:36",
+      "round2:6",
+      "science:37"
+    ],
+    "在故事里岔路": [
+      "indie:29",
+      "round2:18",
+      "indie:34",
+      "trail_art:3",
+      "round2:11",
+      "indie:36",
+      "indie:44",
+      "indie:42",
+      "directories:2",
+      "indie:30",
+      "indie:31",
+      "round2:19",
+      "round2:20",
+      "indie:15"
+    ],
+    "日常事物考古": [
+      "languages:41",
+      "round2:17",
+      "languages:38",
+      "languages:17",
+      "languages:13",
+      "trail_languages:2",
+      "round2:1",
+      "directories:43"
+    ]
+  },
+  "关联": [
+    {
+      "from": "round2:19",
+      "to": "round2:20",
+      "kind": "原站链接",
+      "proof": "https://downpour.games/",
+      "note": "Downpour 首页把 holly 的找猫游戏列为示例，入口是 their adorable kittens。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "round2:19",
+      "to": "trail_art:1",
+      "kind": "同一作者",
+      "proof": "https://v21.io/",
+      "note": "V Buckenham 的作品页同时列出 Downpour 和 Frog Chorus，青蛙插画由 Viviane Schwarz 完成。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "round2:19",
+      "to": "trail_art:2",
+      "kind": "同一作者",
+      "proof": "https://v21.io/",
+      "note": "V Buckenham 既制作了照片故事工具，也在网页作品栏列出了 Display Case。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "trail_art:2",
+      "to": "trail_art:4",
+      "kind": "同一作者",
+      "proof": "https://v21.io/",
+      "note": "同一份网页作品目录里，有字符陈列柜，也有 Soft Landscapes。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "trail_art:2",
+      "to": "trail_art:3",
+      "kind": "同刊作品",
+      "proof": "https://taper.badquar.to/7/index.html",
+      "note": "Taper 第七期 Wonders 收录了两件作品，一件陈列字符，一件搬运单词。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "science:1",
+      "to": "science:2",
+      "kind": "同一作者",
+      "proof": "https://ciechanow.ski/archives/",
+      "note": "Bartosz Ciechanowski 的作品年表中有 Mechanical Watch 与 Naval Architecture。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "indie:16",
+      "to": "indie:17",
+      "kind": "同一档案",
+      "proof": "https://archive.rhizome.org/",
+      "note": "Rhizome 的档案目录列出 2009 年的 HTML Color Codes 和 2006 年的 Gif Show。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "languages:29",
+      "to": "languages:33",
+      "kind": "原站链接",
+      "proof": "https://dambinran.damnet.or.jp/columns/298497/",
+      "note": "日本水坝协会的文章在中部地区推荐中列出了 d@m encyclopedia，指向 Dampedia。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "science:3",
+      "to": "trail_science:1",
+      "kind": "原站链接",
+      "proof": "https://academo.org/demos/virtual-oscilloscope/",
+      "note": "虚拟示波器开头的 online spectrum analyser 通往频谱分析器。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "science:22",
+      "to": "trail_science:2",
+      "kind": "同一作者",
+      "proof": "https://thesandhunter.com/",
+      "note": "沙粒猎人在 More nature sites 介绍了自己的扶桑花观察站，经作者汇总页可找到花朵地图。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "languages:1",
+      "to": "trail_languages:1",
+      "kind": "原站链接",
+      "proof": "https://osampo2001.sakura.ne.jp/futa/futa.html",
+      "note": "井盖相册顶部的 FACES 通往站长收集的街头人脸。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "languages:26",
+      "to": "trail_languages:2",
+      "kind": "原站链接",
+      "proof": "https://pueblo.plazuela.es/",
+      "note": "市镇游戏页脚的 Plazuela 栏有 Dichoso，跟过去就能猜谚语。",
+      "verified": "2026-12-26"
+    },
+    {
+      "from": "trail_languages:1",
+      "to": "round2:17",
+      "kind": "跨题联想",
+      "note": "墙上的人脸需要独白，厨房里的展品需要展签。你会怎么写？"
+    },
+    {
+      "from": "trail_science:2",
+      "to": "languages:1",
+      "kind": "跨题联想",
+      "note": "同一条步行路线，低头记录井盖，抬头就能记录花色。"
+    },
+    {
+      "from": "trail_art:1",
+      "to": "languages:27",
+      "kind": "跨题联想",
+      "note": "一边用蛙鸣传递在场感，一边把实地录音放进地图。声音能告诉你身在何处吗？"
+    },
+    {
+      "from": "trail_art:3",
+      "to": "science:36",
+      "kind": "跨题联想",
+      "note": "让规则决定形状。单词的长度堆出一座塔，函数的曲线铺成一条雪道。"
+    },
+    {
+      "from": "science:16",
+      "to": "trail_art:4",
+      "kind": "跨题联想",
+      "note": "一条线可以由旋转的圆描出，也可以只靠两种颜色的边界浮现。"
+    },
+    {
+      "from": "round2:8",
+      "to": "trail_art:2",
+      "kind": "跨题联想",
+      "note": "把图案放进一格格的展柜，试着像辨认字符一样辨认雪晶。"
+    },
+    {
+      "from": "round2:6",
+      "to": "science:39",
+      "kind": "跨题联想",
+      "note": "地图围绕一个点展开，试着换个问题。站在这里能看多远？一滴雨从这里能走多远？"
+    }
+  ]
+}
